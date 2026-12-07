@@ -1,0 +1,8 @@
+2026-11-30 15:11:35,833 - grasp_gen.dataset.renderer - WARNING - Pyrender import failed: No module named 'pyrender'. Rendering features are disabled. This is expected in headless environments. For inference-only usage, ensure mesh_mode=True is used.
+2026-11-30 15:11:36,016 - grasp_gen.models.discriminator - INFO - Pose representation is mlp
+2026-11-30 15:11:36,020 - grasp_gen.models.grasp_gen - INFO - Loading generator checkpoint from /home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/models/graspgen/graspgen_robotiq_2f_140_gen.pth
+2026-11-30 15:11:36,227 - grasp_gen.models.grasp_gen - INFO - Loading discriminator checkpoint from /home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/models/graspgen/graspgen_robotiq_2f_140_dis.pth
+/home/wbr/piper_grasp_v2_mujoco_fixed_20261117/vendor/GraspGen/grasp_gen/models/generator.py:547: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.sqrt(torch.tensor(var_pos, device=device)),
+/home/wbr/piper_grasp_v2_mujoco_fixed_20261117/vendor/GraspGen/grasp_gen/models/generator.py:559: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.sqrt(torch.tensor(var_rot, device=device)),

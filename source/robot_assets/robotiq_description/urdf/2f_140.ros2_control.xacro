@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="/data1/Diffusion_Suction/grasp_migration/robot_assets/robotiq_description/urdf/common.ros2_control.xacro" />
+
+    <xacro:macro name="robotiq_gripper_ros2_control" params="
+        name
+        prefix
+        sim_gazebo:=false
+        sim_topic_based:=false
+        sim_joint_commands_topic:=/sim/joint_commands
+        sim_joint_states_topic:=/sim/joint_states
+        use_fake_hardware:=false
+        mock_sensor_commands:=false
+        com_port:=/dev/ttyUSB0
+        baudrate:=115200
+        gripper_speed_multiplier:=1.0
+        gripper_force_multiplier:=0.5
+        gripper_max_speed:=0.250
+        gripper_max_force:=125.0
+        gripper_closed_position:=0.695">
+
+        <ros2_control name="${name}" type="system">
+            <!-- Plugins -->
+            <!-- No 2F-140 profile yet (robotiq/grippers#34): it keeps the 2F-85's. -->
+            <xacro:robotiq_hardware
+                sim_gazebo="${sim_gazebo}"
+                sim_topic_based="${sim_topic_based}"
+                sim_joint_commands_topic="${sim_joint_commands_topic}"
+                sim_joint_states_topic="${sim_joint_states_topic}"
+                use_fake_hardware="${use_fake_hardware}"
+                mock_sensor_commands="${mock_sensor_commands}"
+                com_port="${com_port}"
+                baudrate="${baudrate}"
+                gripper_speed_multiplier="${gripper_speed_multiplier}"
+                gripper_force_multiplier="${gripper_force_multiplier}"
+                gripper_max_speed="${gripper_max_speed}"
+                gripper_max_force="${gripper_max_force}"
+                gripper_closed_position="${gripper_closed_position}"
+                gripper_profile="2f_85"/>
+
+            <!-- Joint interfaces -->
+            <!-- With Gazebo or Hardware, they handle mimic joints, so we only need this command interface activated -->
+            <joint name="${prefix}finger_joint">
+                <command_interface name="position" />
+                <!-- Mock-only; see the same block in 2f_85.ros2_control.xacro. -->
+                <xacro:if value="${use_fake_hardware}">
+                    <command_interface name="set_gripper_max_velocity"/>
+                    <command_interface name="set_gripper_max_effort"/>
+                </xacro:if>
+                <state_interface name="position">
+                    <param name="initial_value">${gripper_closed_position}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+                <xacro:unless value="${use_fake_hardware or sim_gazebo or sim_topic_based}">
+                    <state_interface name="motor_current"/>
+                    <state_interface name="object_status"/>
+                    <state_interface name="gripper_fault"/>
+                    <state_interface name="gripper_fault_severity"/>
+                </xacro:unless>
+            </joint>
+            <!-- When simulating we need to include the rest of the gripper joints -->
+            <xacro:if value="${sim_topic_based or sim_gazebo}">
+                <xacro:robotiq_sim_mimic_joint name="${prefix}left_inner_knuckle_joint" sim_gazebo="${sim_gazebo}"/>
+                <xacro:robotiq_sim_mimic_joint name="${prefix}left_inner_finger_joint" sim_gazebo="${sim_gazebo}"/>
+                <xacro:robotiq_sim_mimic_joint name="${prefix}right_outer_knuckle_joint" sim_gazebo="${sim_gazebo}"/>
+                <xacro:robotiq_sim_mimic_joint name="${prefix}right_inner_knuckle_joint" sim_gazebo="${sim_gazebo}"/>
+                <xacro:robotiq_sim_mimic_joint name="${prefix}right_inner_finger_joint" sim_gazebo="${sim_gazebo}"/>
+            </xacro:if>
+
+            <!-- Only add this with fake hardware mode -->
+            <xacro:unless value="${sim_gazebo or sim_topic_based}">
+                <gpio name="${prefix}reactivate_gripper">
+                    <command_interface name="reactivate_gripper_cmd" />
+                    <command_interface name="reactivate_gripper_response" />
+                </gpio>
+            </xacro:unless>
+
+        </ros2_control>
+    </xacro:macro>
+
+</robot>

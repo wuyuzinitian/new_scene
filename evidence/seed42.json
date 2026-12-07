@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "mode": "headless",
+  "validated_on": "source server, relocated package directory",
+  "requested": 8,
+  "verified": 8,
+  "task_wall_s": 16.61864224999954,
+  "cycles": [
+    {
+      "cycle": 1,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 2,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 3,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 4,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 5,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 6,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 7,
+      "result": "physical_delivery_verified"
+    },
+    {
+      "cycle": 8,
+      "result": "physical_delivery_verified"
+    }
+  ]
+}

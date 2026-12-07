@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="er7_p1_parcel_sorting">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" discardvisual="false" fusestatic="false" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" solver="Newton" iterations="80" tolerance="1e-9" cone="elliptic">
+    <flag multiccd="enable" />
+  </option>
+  <size memory="256M" nkey="2" />
+  <visual>
+    <global offwidth="1920" offheight="1080" azimuth="130" elevation="-22" />
+    <map znear=".01" zfar="12" />
+    <quality shadowsize="2048" offsamples="4" />
+    <headlight ambient=".42 .42 .42" diffuse=".65 .65 .65" specular=".12 .12 .12" />
+  </visual>
+  <statistic center=".9 0 1.4" extent="4.2" />
+  <default>
+    <geom friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" margin="0" />
+  </default>
+  <asset>
+    <texture name="skybox" type="skybox" builtin="gradient" rgb1=".60 .68 .76" rgb2=".09 .11 .14" width="512" height="3072" />
+    <texture name="ground_grid" type="2d" builtin="checker" rgb1=".42 .45 .48" rgb2=".36 .39 .42" width="512" height="512" />
+    <material name="ground_material" texture="ground_grid" texrepeat="12 12" reflectance=".04" />
+    <material name="material_black_rubber_belt" rgba="0.055 0.055 0.05 1" />
+    <material name="material_black_steel_plate" rgba="0.09 0.09 0.1 1" />
+    <material name="material_kraft_cardboard" rgba="0.62 0.47 0.3 1" />
+    <material name="material_orange_painted_steel" rgba="0.847 0.325 0.098 1" />
+    <material name="material_packing_tape" rgba="0.78 0.66 0.46 1" />
+    <material name="material_roller_steel" rgba="0.47 0.48 0.5 1" />
+    <material name="material_safety_yellow" rgba="0.93 0.7 0.05 1" />
+    <material name="material_pedestal" rgba="0.3 0.31 0.33 1" />
+    <material name="material_arm" rgba="0.8 0.82 0.85 1" />
+    <material name="material_hand" rgba="0.12 0.12 0.13 1" />
+    <material name="material_pad" rgba="0.05 0.05 0.05 1" />
+    <material name="material_floor" rgba="0.52 0.53 0.55 1" />
+    <mesh name="mesh_base_link_23fda1daace1" file="assets/robot/meshes/er7/visual/base_link.stl" scale="1 1 1" />
+    <material name="robot_base_link_visual_0" rgba="0.22 0.29 0.37 1" />
+    <mesh name="mesh_base_link_91212c5110d8" file="assets/robot/meshes/er7/collision/base_link.stl" scale="1 1 1" />
+    <mesh name="mesh_link_1_806e71ea9e4c" file="assets/robot/meshes/er7/visual/link_1.stl" scale="1 1 1" />
+    <material name="robot_link_1_visual_0" rgba="0.84 0.87 0.9 1" />
+    <mesh name="mesh_link_1_543432e871c7" file="assets/robot/meshes/er7/collision/link_1.stl" scale="1 1 1" />
+    <mesh name="mesh_link_2_4fa187090cd5" file="assets/robot/meshes/er7/visual/link_2.stl" scale="1 1 1" />
+    <material name="robot_link_2_visual_0" rgba="0.87 0.9 0.93 1" />
+    <mesh name="mesh_link_2_2cb893168057" file="assets/robot/meshes/er7/collision/link_2.stl" scale="1 1 1" />
+    <mesh name="mesh_link_3_f0abb6ac51d9" file="assets/robot/meshes/er7/visual/link_3.stl" scale="1 1 1" />
+    <material name="robot_link_3_visual_0" rgba="0.81 0.85 0.9 1" />
+    <mesh name="mesh_link_3_b12d32ec444a" file="assets/robot/meshes/er7/collision/link_3.stl" scale="1 1 1" />
+    <mesh name="mesh_link_4_b9ac46ed1eb5" file="assets/robot/meshes/er7/visual/link_4.stl" scale="1 1 1" />
+    <material name="robot_link_4_visual_0" rgba="0.85 0.88 0.92 1" />
+    <mesh name="mesh_link_4_f051889e5425" file="assets/robot/meshes/er7/collision/link_4.stl" scale="1 1 1" />
+    <mesh name="mesh_link_5_4c2cd5045017" file="assets/robot/meshes/er7/visual/link_5.stl" scale="1 1 1" />
+    <material name="robot_link_5_visual_0" rgba="0.83 0.86 0.9 1" />
+    <mesh name="mesh_link_5_6c6636949d75" file="assets/robot/meshes/er7/collision/link_5.stl" scale="1 1 1" />
+    <mesh name="mesh_link_6_e992ec28a069" file="assets/robot/meshes/er7/visual/link_6.stl" scale="1 1 1" />
+    <material name="robot_link_6_visual_0" rgba="0.35 0.4 0.46 1" />
+    <mesh name="mesh_link_6_e7139f7464c8" file="assets/robot/meshes/er7/collision/link_6.stl" scale="1 1 1" />
+    <mesh name="mesh_adapter_m_4b93a86f5a2f" file="assets/robot/meshes/adapter_m.stl" scale="1 1 1" />
+    <material name="robot_adapter_link_visual_0" rgba="0.15 0.55 0.61 1" />
+    <mesh name="mesh_robotiq_2f_140_base_link_7a585acc63ba" file="assets/robot/meshes/robotiq/visual/robotiq_2f_140_base_link.stl" scale="1 1 1" />
+    <material name="robot_rq_robotiq_140_base_link_visual_0" rgba="0.1 0.1 0.1 1" />
+    <mesh name="mesh_robotiq_2f_140_base_link_f37693df0d1e" file="assets/robot/meshes/robotiq/collision/robotiq_2f_140_base_link.stl" scale="1 1 1" />
+    <mesh name="mesh_robotiq_2f_140_outer_knuckle_5f6f3623b90e" file="assets/robot/meshes/robotiq/visual/robotiq_2f_140_outer_knuckle.stl" scale="1 1 1" />
+    <material name="robot_rq_left_outer_knuckle_visual_0" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+    <mesh name="mesh_robotiq_2f_140_outer_knuckle_8186d96e006b" file="assets/robot/meshes/robotiq/collision/robotiq_2f_140_outer_knuckle.stl" scale="1 1 1" />
+    <mesh name="mesh_robotiq_2f_140_outer_finger_2844e146f6ee" file="assets/robot/meshes/robotiq/visual/robotiq_2f_140_outer_finger.stl" scale="1 1 1" />
+    <material name="robot_rq_left_outer_finger_visual_0" rgba="0.1 0.1 0.1 1" />
+    <mesh name="mesh_robotiq_2f_140_outer_finger_f65ef753b2ec" file="assets/robot/meshes/robotiq/collision/robotiq_2f_140_outer_finger.stl" scale="1 1 1" />
+    <mesh name="mesh_robotiq_2f_140_inner_finger_16c447479410" file="assets/robot/meshes/robotiq/visual/robotiq_2f_140_inner_finger.stl" scale="1 1 1" />
+    <material name="robot_rq_left_inner_finger_visual_0" rgba="0.1 0.1 0.1 1" />
+    <mesh name="mesh_robotiq_2f_140_inner_finger_5bca2e46b5c7" file="assets/robot/meshes/robotiq/collision/robotiq_2f_140_inner_finger.stl" scale="1 1 1" />
+    <material name="robot_rq_left_inner_finger_pad_visual_0" rgba="0.9 0.9 0.9 1" />
+    <mesh name="mesh_robotiq_2f_140_inner_knuckle_14d74c6340f7" file="assets/robot/meshes/robotiq/visual/robotiq_2f_140_inner_knuckle.stl" scale="1 1 1" />
+    <material name="robot_rq_left_inner_knuckle_visual_0" rgba="0.1 0.1 0.1 1" />
+    <mesh name="mesh_robotiq_2f_140_inner_knuckle_9db90499fa97" file="assets/robot/meshes/robotiq/collision/robotiq_2f_140_inner_knuckle.stl" scale="1 1 1" />
+    <material name="robot_rq_right_outer_knuckle_visual_0" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+    <material name="robot_rq_right_outer_finger_visual_0" rgba="0.1 0.1 0.1 1" />
+    <material name="robot_rq_right_inner_finger_visual_0" rgba="0.1 0.1 0.1 1" />
+    <material name="robot_rq_right_inner_finger_pad_visual_0" rgba="0.9 0.9 0.9 1" />
+    <material name="robot_rq_right_inner_knuckle_visual_0" rgba="0.1 0.1 0.1 1" />
+    <mesh name="mesh_object_b8266bdd6e54" file="assets/parcels/32/object.obj" scale="0.001 0.001 0.001" />
+    <texture name="parcel_texture_32" type="2d" file="assets/parcels/32/material_0.png" />
+    <material name="parcel_material_32" texture="parcel_texture_32" specular=".12" shininess=".2" />
+    <mesh name="mesh_object_86664d03e908" file="assets/parcels/91/object.obj" scale="0.001 0.001 0.001" />
+    <texture name="parcel_texture_91" type="2d" file="assets/parcels/91/material_0.png" />
+    <material name="parcel_material_91" texture="parcel_texture_91" specular=".12" shininess=".2" />
+    <mesh name="mesh_object_68d31c0622db" file="assets/parcels/20/object.obj" scale="0.001 0.001 0.001" />
+    <texture name="parcel_texture_20" type="2d" file="assets/parcels/20/material_0.png" />
+    <material name="parcel_material_20" texture="parcel_texture_20" specular=".12" shininess=".2" />
+    <mesh name="mesh_object_b29d352ca12f" file="assets/parcels/25/object.obj" scale="0.001 0.001 0.001" />
+    <texture name="parcel_texture_25" type="2d" file="assets/parcels/25/material_0.png" />
+    <material name="parcel_material_25" texture="parcel_texture_25" specular=".12" shininess=".2" />
+    <mesh name="mesh_object_cee8d8091851" file="assets/parcels/31/object.obj" scale="0.001 0.001 0.001" />
+    <texture name="parcel_texture_31" type="2d" file="assets/parcels/31/material_0.png" />
+    <material name="parcel_material_31" texture="parcel_texture_31" specular=".12" shininess=".2" />
+  </asset>
+  <worldbody>
+    <light pos="0 -1 6" dir="0 .2 -1" directional="true" castshadow="false" diffuse=".70 .70 .70" ambient=".35 .36 .38" />
+    <light name="fill" pos="-3 3 5" dir=".5 -.5 -1" directional="true" castshadow="false" diffuse=".35 .37 .40" ambient=".20 .20 .22" />
+    <geom name="floor" type="plane" size="9 9 .05" material="ground_material" contype="1" conaffinity="3" />
+    <geom name="conveyor_frame_mesh_0" type="box" pos="-0.4159620649138 -0.579999983310699 1.38937826652501" quat="0.965925812721252 0 -0.258819095738294 0" size="1.54999995231628 0.0799999982118607 0.0799999982118607" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_frame_mesh_1" type="box" pos="-0.4159620649138 0.579999983310699 1.38937826652501" quat="0.965925812721252 0 -0.258819095738294 0" size="1.54999995231628 0.0799999982118607 0.0799999982118607" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_frame_mesh_2" type="box" pos="-0.435962079274541 0 1.4240192991624" quat="0.965925812721252 0 -0.258819095738294 0" size="1.45000004768372 0.300000011920929 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_belt_mesh_0" type="box" pos="-0.445962190628052 0 1.44133973121643" quat="0.965925812721252 0 -0.258819095738294 0" size="1.5 0.5 0.00999999977648258" material="material_black_rubber_belt" friction="1.0 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_0" type="box" pos="-1.41519223898649 -0.579999983310699 0.377547711133957" quat="1 0 0 0" size="0.0399999991059303 0.0399999991059303 0.357547998428345" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_1" type="box" pos="-1.41519223898649 -0.579999983310699 0.00999970175325871" quat="1 0 0 0" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_2" type="box" pos="-1.41519223898649 0.579999983310699 0.377547711133957" quat="1 0 0 0" size="0.0399999991059303 0.0399999991059303 0.357547998428345" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_3" type="box" pos="-1.41519223898649 0.579999983310699 0.00999970175325871" quat="1 0 0 0" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_4" type="box" pos="0.663268752396107 -0.579999983310699 0.977547705173492" quat="1 0 0 0" size="0.0399999991059303 0.0399999991059303 0.957548022270203" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_5" type="box" pos="0.663268752396107 -0.579999983310699 0.00999970175325871" quat="1 0 0 0" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_6" type="box" pos="0.663268752396107 0.579999983310699 0.977547705173492" quat="1 0 0 0" size="0.0399999991059303 0.0399999991059303 0.957548022270203" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_7" type="box" pos="0.663268752396107 0.579999983310699 0.00999970175325871" quat="1 0 0 0" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_8" type="box" pos="-1.41519223898649 0 0.405052691698074" quat="1 0 0 0" size="0.0299999993294477 0.540000021457672 0.0299999993294477" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_9" type="box" pos="0.663268752396107 0 1.0650526881218" quat="1 0 0 0" size="0.0299999993294477 0.540000021457672 0.0299999993294477" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_10" type="box" pos="-0.375962220132351 -0.579999983310699 0.735052704811096" quat="0.978145819038175 0 -0.207920072860071 0" size="1.09036695957184 0.025000000372529 0.025000000372529" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="conveyor_legs_mesh_11" type="box" pos="-0.375962220132351 0.579999983310699 0.735052704811096" quat="0.978145819038175 0 -0.207920072860071 0" size="1.09036695957184 0.025000000372529 0.025000000372529" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_left_mesh_0" type="box" pos="-0.488792683620513 -0.671748086810112 1.51552441162249" quat="0.962534689761865 0.0808680819992865 -0.257910446889358 0.0216685418087958" size="1.42999994754791 0.00800000037997961 0.170000001788139" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_left_mesh_1" type="box" pos="-0.458962177661718 -0.580000087618828 1.46385647219657" quat="0.965925812721252 0 -0.258819095738294 0" size="1.42999994754791 0.0799999982118607 0.00600000005215406" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_left_mesh_2" type="box" pos="-0.51923268996545 -0.839013069868088 1.56824803642883" quat="0.9658369483748 0.0131020927818977 -0.258795284603433 0.00351069591621794" size="1.42999994754791 0.0199999995529652 0.00800000037997961" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_right_mesh_0" type="box" pos="-0.488792683620513 0.671748086810112 1.51552441162249" quat="0.962534689761865 -0.0808680819992865 -0.257910446889358 -0.0216685418087958" size="1.42999994754791 0.00800000037997961 0.170000001788139" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_right_mesh_1" type="box" pos="-0.458962177661718 0.580000087618828 1.46385647219657" quat="0.965925812721252 0 -0.258819095738294 0" size="1.42999994754791 0.0799999982118607 0.00600000005215406" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="guard_right_mesh_2" type="box" pos="-0.51923268996545 0.839013069868088 1.56824803642883" quat="0.9658369483748 -0.0131020927818977 -0.258795284603433 -0.00351069591621794" size="1.42999994754791 0.0199999995529652 0.00800000037997961" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="outlet_plate_mesh_0" type="box" pos="1.10177307684601 0 2.23706583308596" quat="0.971198490897378 0 -0.238271885203974 0" size="0.174999997019768 0.550000011920929 0.00999999977648258" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="outlet_plate_mesh_1" type="box" pos="0.919702406543023 -0.550000011920929 2.20093946350636" quat="0.965925812721252 0 -0.258819095738294 0" size="0.0125000001862645 0.0199999995529652 0.0450000017881393" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="outlet_plate_mesh_2" type="box" pos="0.919702406543023 0.550000011920929 2.20093946350636" quat="0.965925812721252 0 -0.258819095738294 0" size="0.0125000001862645 0.0199999995529652 0.0450000017881393" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="roller_head_mesh_0" type="cylinder" pos="0.860575735569 0 2.17834973335266" quat="0.68301279575639 0.683012588840244 -0.183012765418629 0.183012709975602" size="0.0549999997019768 0.509999990463257" material="material_roller_steel" contype="0" conaffinity="0" />
+    <geom name="roller_tail_mesh_0" type="cylinder" pos="-1.73750007152557 0 0.678349018096924" quat="0.68301279575639 0.683012588840244 -0.183012765418629 0.183012709975602" size="0.0549999997019768 0.509999990463257" material="material_roller_steel" contype="0" conaffinity="0" />
+    <geom name="floor_marking_mesh_0" type="box" pos="-0.450962007045746 -0.759999990463257 0.00249999994412065" quat="1 0 0 0" size="1.5490380525589 0.0399999991059303 0.00249999994412065" material="material_safety_yellow" contype="0" conaffinity="0" />
+    <geom name="placement_frame_mesh_0" type="box" pos="2.61222493648527 -1.15119580756939e-07 2.13000011444092" quat="0.70710688829422 0 0 0.707106674078859" size="3.25 0.0799999982118607 0.0799999982118607" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_1" type="box" pos="1.85222494602205 1.15119580756939e-07 2.13000011444092" quat="0.70710688829422 0 0 0.707106674078859" size="3.25 0.0799999982118607 0.0799999982118607" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_2" type="box" pos="2.23222494125366 0 2.17000007629395" quat="0.70710688829422 0 0 0.707106674078859" size="3.15 0.300000011920929 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_3" type="box" pos="2.61222460324437 -1.10000013896139 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_4" type="box" pos="2.61222460324437 -1.10000013896139 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_5" type="box" pos="1.85222461278115 -1.09999990872223 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_6" type="box" pos="1.85222461278115 -1.09999990872223 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_7" type="box" pos="2.23222460801276 -1.10000002384181 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="0.0299999993294477 0.340000003576279 0.0299999993294477" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_8" type="box" pos="2.61222526972618 1.09999990872223 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_9" type="box" pos="2.61222526972618 1.09999990872223 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_10" type="box" pos="1.85222527926295 1.10000013896139 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_11" type="box" pos="1.85222527926295 1.10000013896139 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_12" type="box" pos="2.23222527449457 1.10000002384181 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="0.0299999993294477 0.340000003576279 0.0299999993294477" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_13" type="box" pos="2.61222493648527 -1.15119580756939e-07 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="3.1 0.025000000372529 0.025000000372529" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_frame_mesh_14" type="box" pos="1.85222494602205 1.15119580756939e-07 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="3.1 0.025000000372529 0.025000000372529" material="material_orange_painted_steel" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_belt_mesh_0" type="box" pos="2.23222494125366 0 2.19000005722046" quat="0.70710688829422 0 0 0.707106674078859" size="3.2 0.300000011920929 0.00999999977648258" material="material_black_rubber_belt" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" priority="1" contype="1" conaffinity="3" />
+    <geom name="placement_roller_in_mesh_0" type="cylinder" pos="2.2322244644165 -3.2 2.14499998092651" quat="0.500000151473134 0.499999999999977 0.499999848526866 0.499999999999977" size="0.0549999997019768 0.310000002384186" material="material_roller_steel" contype="0" conaffinity="0" />
+    <geom name="placement_roller_out_mesh_0" type="cylinder" pos="2.23222541809082 3.2 2.14499998092651" quat="0.500000151473134 0.499999999999977 0.499999848526866 0.499999999999977" size="0.0549999997019768 0.310000002384186" material="material_roller_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_n_mesh_3" type="box" pos="2.61222460324437 -2.9 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_n_mesh_4" type="box" pos="2.61222460324437 -2.9 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_n_mesh_5" type="box" pos="1.85222461278115 -2.9 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_n_mesh_6" type="box" pos="1.85222461278115 -2.9 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_n_mesh_7" type="box" pos="2.23222460801276 -2.9 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="0.0299999993294477 0.340000003576279 0.0299999993294477" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_p_mesh_8" type="box" pos="2.61222526972618 2.9 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_p_mesh_9" type="box" pos="2.61222526972618 2.9 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_p_mesh_10" type="box" pos="1.85222527926295 2.9 1.04250001907349" quat="0.70710688829422 0 0 0.707106674078859" size="0.0399999991059303 0.0399999991059303 1.02250003814697" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_p_mesh_11" type="box" pos="1.85222527926295 2.9 0.00999999977648258" quat="0.70710688829422 0 0 0.707106674078859" size="0.0799999982118607 0.0799999982118607 0.00999999977648258" material="material_black_steel_plate" contype="0" conaffinity="0" />
+    <geom name="placement_frame_ext_p_mesh_12" type="box" pos="2.23222527449457 2.9 1.13650000095367" quat="0.70710688829422 0 0 0.707106674078859" size="0.0299999993294477 0.340000003576279 0.0299999993294477" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_00_mesh_0" type="box" pos="1.98822494125366 -2.805 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_00_mesh_1" type="box" pos="2.47622494125366 -2.805 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_00_mesh_2" type="box" pos="2.23222494125366 -2.949 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_00_mesh_3" type="box" pos="2.23222494125366 -2.661 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_01_mesh_0" type="box" pos="1.98822494125366 -2.475 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_01_mesh_1" type="box" pos="2.47622494125366 -2.475 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_01_mesh_2" type="box" pos="2.23222494125366 -2.619 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_01_mesh_3" type="box" pos="2.23222494125366 -2.331 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_02_mesh_0" type="box" pos="1.98822494125366 -2.145 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_02_mesh_1" type="box" pos="2.47622494125366 -2.145 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_02_mesh_2" type="box" pos="2.23222494125366 -2.289 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_02_mesh_3" type="box" pos="2.23222494125366 -2.001 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_03_mesh_0" type="box" pos="1.98822494125366 -1.815 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_03_mesh_1" type="box" pos="2.47622494125366 -1.815 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_03_mesh_2" type="box" pos="2.23222494125366 -1.959 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_03_mesh_3" type="box" pos="2.23222494125366 -1.671 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_04_mesh_0" type="box" pos="1.98822494125366 -1.485 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_04_mesh_1" type="box" pos="2.47622494125366 -1.485 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_04_mesh_2" type="box" pos="2.23222494125366 -1.629 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_04_mesh_3" type="box" pos="2.23222494125366 -1.341 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_05_mesh_0" type="box" pos="1.98822494125366 -1.155 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_05_mesh_1" type="box" pos="2.47622494125366 -1.155 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_05_mesh_2" type="box" pos="2.23222494125366 -1.299 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_05_mesh_3" type="box" pos="2.23222494125366 -1.011 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_06_mesh_0" type="box" pos="1.98822494125366 -0.825 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_06_mesh_1" type="box" pos="2.47622494125366 -0.825 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_06_mesh_2" type="box" pos="2.23222494125366 -0.969 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_06_mesh_3" type="box" pos="2.23222494125366 -0.681 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_07_mesh_0" type="box" pos="1.98822494125366 -0.495 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_07_mesh_1" type="box" pos="2.47622494125366 -0.495 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_07_mesh_2" type="box" pos="2.23222494125366 -0.639 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_07_mesh_3" type="box" pos="2.23222494125366 -0.351 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_08_mesh_0" type="box" pos="1.98822494125366 -0.165 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_08_mesh_1" type="box" pos="2.47622494125366 -0.165 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_08_mesh_2" type="box" pos="2.23222494125366 -0.309 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_08_mesh_3" type="box" pos="2.23222494125366 -0.021 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_09_mesh_0" type="box" pos="1.98822494125366 0.165 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_09_mesh_1" type="box" pos="2.47622494125366 0.165 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_09_mesh_2" type="box" pos="2.23222494125366 0.021 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_09_mesh_3" type="box" pos="2.23222494125366 0.309 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_10_mesh_0" type="box" pos="1.98822494125366 0.495 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_10_mesh_1" type="box" pos="2.47622494125366 0.495 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_10_mesh_2" type="box" pos="2.23222494125366 0.351 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_10_mesh_3" type="box" pos="2.23222494125366 0.639 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_11_mesh_0" type="box" pos="1.98822494125366 0.825 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_11_mesh_1" type="box" pos="2.47622494125366 0.825 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_11_mesh_2" type="box" pos="2.23222494125366 0.681 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_11_mesh_3" type="box" pos="2.23222494125366 0.969 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_12_mesh_0" type="box" pos="1.98822494125366 1.155 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_12_mesh_1" type="box" pos="2.47622494125366 1.155 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_12_mesh_2" type="box" pos="2.23222494125366 1.011 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_12_mesh_3" type="box" pos="2.23222494125366 1.299 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_13_mesh_0" type="box" pos="1.98822494125366 1.485 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_13_mesh_1" type="box" pos="2.47622494125366 1.485 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_13_mesh_2" type="box" pos="2.23222494125366 1.341 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_13_mesh_3" type="box" pos="2.23222494125366 1.629 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_14_mesh_0" type="box" pos="1.98822494125366 1.815 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_14_mesh_1" type="box" pos="2.47622494125366 1.815 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_14_mesh_2" type="box" pos="2.23222494125366 1.671 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_14_mesh_3" type="box" pos="2.23222494125366 1.959 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_15_mesh_0" type="box" pos="1.98822494125366 2.145 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_15_mesh_1" type="box" pos="2.47622494125366 2.145 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_15_mesh_2" type="box" pos="2.23222494125366 2.001 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_15_mesh_3" type="box" pos="2.23222494125366 2.289 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_16_mesh_0" type="box" pos="1.98822494125366 2.475 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_16_mesh_1" type="box" pos="2.47622494125366 2.475 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_16_mesh_2" type="box" pos="2.23222494125366 2.331 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_16_mesh_3" type="box" pos="2.23222494125366 2.619 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_17_mesh_0" type="box" pos="1.98822494125366 2.805 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_17_mesh_1" type="box" pos="2.47622494125366 2.805 2.225" size="0.006 0.15 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_17_mesh_2" type="box" pos="2.23222494125366 2.661 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="placement_zone_17_mesh_3" type="box" pos="2.23222494125366 2.949 2.225" size="0.238 0.006 0.025" material="material_orange_painted_steel" contype="0" conaffinity="0" />
+    <geom name="robot_pedestal" type="box" pos="1.5 0.5 1.11" quat="1 0 0 0" size="0.175 0.2 1.11" material="material_pedestal" friction=".8 .005 .0001" condim="4" solref=".004 1" solimp=".95 .99 .001" contype="1" conaffinity="3" />
+    <body name="base_link" pos="1.55 0.5 2.22" quat="1 0 0 0">
+      <inertial pos="-0.0267947404333 -0.000286812487286 0.107509036704" mass="18.7635735894" fullinertia="0.124956738156 0.178584796627 0.166038767935 -0.00074153289749 -0.00276338775185 -0.000233203516551" />
+      <geom name="base_link_visual_0" pos="0 0 0" type="mesh" mesh="mesh_base_link_23fda1daace1" group="2" contype="0" conaffinity="0" material="robot_base_link_visual_0" />
+      <geom name="base_link_collision_0" pos="0 0 0" type="mesh" mesh="mesh_base_link_91212c5110d8" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+      <body name="link_1" pos="0 0 0" quat="1 0 0 0">
+        <joint name="joint_1" type="hinge" axis="0 0 1" damping="0" armature=".005" limited="true" range="-2.96705972839 2.96705972839" frictionloss=".3" />
+        <inertial pos="0.0110410360382 0.0101435952416 0.299891360065" mass="7.03642641061" fullinertia="0.0595001364492 0.0553265869648 0.0451105710996 -0.00112549254117 -0.0075392193319 -0.00355127083606" />
+        <geom name="link_1_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_1_806e71ea9e4c" group="2" contype="0" conaffinity="0" material="robot_link_1_visual_0" />
+        <geom name="link_1_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_1_543432e871c7" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+        <body name="link_2" pos="0.04 0 0.391" quat="1 0 0 0">
+          <joint name="joint_2" type="hinge" axis="0 1 0" damping="0" armature=".005" limited="true" range="-1.3962634016 2.3561944902" frictionloss=".3" />
+          <inertial pos="-0.0105899273074 0.00137438033094 0.143203385664" mass="9.8" fullinertia="0.215588662639 0.210722352488 0.0338834460622 -2.59734060845e-05 0.00316301692878 -0.00614712085718" />
+          <geom name="link_2_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_2_4fa187090cd5" group="2" contype="0" conaffinity="0" material="robot_link_2_visual_0" />
+          <geom name="link_2_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_2_2cb893168057" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+          <body name="link_3" pos="0 0 0.43" quat="1 0 0 0">
+            <joint name="joint_3" type="hinge" axis="0 1 0" damping="0" armature=".005" limited="true" range="-3.3161255788 1.1344640138" frictionloss=".3" />
+            <inertial pos="0.0190835134433 -0.00576104287456 0.0239143739456" mass="5.8" fullinertia="0.0205804293269 0.0275645138027 0.0220092894631 -0.000700232403524 -0.00265397779352 -0.000930972515682" />
+            <geom name="link_3_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_3_f0abb6ac51d9" group="2" contype="0" conaffinity="0" material="robot_link_3_visual_0" />
+            <geom name="link_3_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_3_b12d32ec444a" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+            <body name="link_4" pos="0 0 0.04" quat="1 0 0 0">
+              <joint name="joint_4" type="hinge" axis="1 0 0" damping="0" armature=".005" limited="true" range="-3.31612557879 3.31612557879" frictionloss=".3" />
+              <inertial pos="0.246819079144 0.000306092252161 3.2370604093e-05" mass="5.76044287454" fullinertia="0.0123470475378 0.054351150609 0.056002694405 -0.000299474423719 -2.1116385395e-05 5.77827750675e-07" />
+              <geom name="link_4_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_4_b9ac46ed1eb5" group="2" contype="0" conaffinity="0" material="robot_link_4_visual_0" />
+              <geom name="link_4_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_4_f051889e5425" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+              <body name="link_5" pos="0.445 0 0" quat="1 0 0 0">
+                <joint name="joint_5" type="hinge" axis="0 1 0" damping="0" armature=".005" limited="true" range="-2.09439510239 2.09439510239" frictionloss=".3" />
+                <inertial pos="0.0229480097697 -0.00572030954429 0.00016353385392" mass="0.776388240032" fullinertia="0.000890665785353 0.0011228417082 0.00121502325373 -0.000116748891176 -1.59123040602e-06 -5.44462969458e-07" />
+                <geom name="link_5_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_5_4c2cd5045017" group="2" contype="0" conaffinity="0" material="robot_link_5_visual_0" />
+                <geom name="link_5_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_5_6c6636949d75" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                <body name="link_6" pos="0 0 0" quat="1 0 0 0">
+                  <joint name="joint_6" type="hinge" axis="1 0 0" damping="0" armature=".005" limited="true" range="-6.28318530718 6.28318530718" frictionloss=".3" />
+                  <inertial pos="0.0758495305705 -6.10350546922e-06 5.92368213721e-05" mass="0.0631688854234" fullinertia="4.27795854669e-05 2.23447526797e-05 2.24412169809e-05 -1.4953008727e-09 1.5870845158e-08 -3.43296385059e-11" />
+                  <geom name="link_6_visual_0" pos="0 0 0" type="mesh" mesh="mesh_link_6_e992ec28a069" group="2" contype="0" conaffinity="0" material="robot_link_6_visual_0" />
+                  <geom name="link_6_collision_0" pos="0 0 0" type="mesh" mesh="mesh_link_6_e7139f7464c8" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                  <body name="flange" pos="0.08 0 0" quat="-7.31230107720312e-14 0.707106781188279 7.31230107716731e-14 0.707106781184816">
+                    <body name="adapter_link" pos="0 0 0.008" quat="1 0 0 0">
+                      <inertial pos="-8.708914502488874e-05 -9.4056272575305e-06 0.005837381927988326" mass="0.1314871736369315" fullinertia="4.75653896507105e-05 4.72631010190922e-05 9.16649724003366e-05 1.07707340225199e-10 4.19410277131573e-08 -5.36412455697799e-09" />
+                      <geom name="adapter_link_visual_0" pos="0 0 0" type="mesh" mesh="mesh_adapter_m_4b93a86f5a2f" group="2" contype="0" conaffinity="0" material="robot_adapter_link_visual_0" />
+                      <geom name="adapter_link_visual_1" pos="0 0 -0.0007999999999999999" type="cylinder" size="0.018 0.0008" group="2" contype="0" conaffinity="0" material="material_hand" />
+                      <geom name="adapter_link_collision_0" pos="0 0 0" type="mesh" mesh="mesh_adapter_m_4b93a86f5a2f" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                      <geom name="adapter_link_collision_1" pos="0 0 -0.0007999999999999999" type="cylinder" size="0.018 0.0008" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                      <body name="coupling_link" pos="0 0 0.01" quat="1 0 0 0">
+                        <inertial pos="0 0 0.00845" mass="0.1" fullinertia="4e-05 4e-05 7e-05 0 0 0" />
+                        <geom name="coupling_link_visual_0" pos="0 0 0.00845" type="cylinder" size="0.0375 0.00845" group="2" contype="0" conaffinity="0" material="material_hand" />
+                        <geom name="coupling_link_collision_0" pos="0 0 0.00845" type="cylinder" size="0.0375 0.00845" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                        <body name="rq_robotiq_base_link" pos="0 0 0" quat="2.83276944882399e-16 0 0 1">
+                          <inertial pos="0 0 0" mass="0.011878097742434895" fullinertia="2.37561954848698e-06 2.37561954848698e-06 2.37561954848698e-06 0 0 0" />
+                          <body name="rq_robotiq_140_base_link" pos="0 0 0.0169" quat="1 0 0 0">
+                            <inertial pos="8.625E-08 -4.6583E-06 0.03145" mass="0.5381253401232704" fullinertia="0.00047524269067482 0.000423620477886198 0.000320186002745075 -1.00826044876884e-09 -6.9056884654968e-10 -8.1726063707049e-08" />
+                            <geom name="rq_robotiq_140_base_link_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_base_link_7a585acc63ba" group="2" contype="0" conaffinity="0" material="robot_rq_robotiq_140_base_link_visual_0" />
+                            <geom name="rq_robotiq_140_base_link_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_base_link_f37693df0d1e" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                            <body name="rq_left_outer_knuckle" pos="0 -0.030601 0.054905" quat="0.410405017840091 0.911903350872051 0 0">
+                              <joint name="rq_finger_joint" type="hinge" axis="-1 0 0" damping="0" armature=".0001" limited="true" range="0 0.7" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                              <inertial pos="-0.000200000000003065 0.0199435877845359 0.0292245259211331" mass="0.020268745055135498" fullinertia="6.87333510470971e-06 4.435750889623e-06 2.89600468611041e-06 -3.75193585608375e-19 -4.60823579409042e-19 -2.89489619742539e-06" />
+                              <geom name="rq_left_outer_knuckle_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_knuckle_5f6f3623b90e" group="2" contype="0" conaffinity="0" material="robot_rq_left_outer_knuckle_visual_0" />
+                              <geom name="rq_left_outer_knuckle_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_knuckle_8186d96e006b" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                              <body name="rq_left_outer_finger" pos="0 0.01821998610742 0.0260018192872234" quat="1 0 0 0">
+                                <inertial pos="0.00030115855001899 0.0373907951953854 -0.0208027427000385" mass="0.05372283182297639" fullinertia="3.62325484577883e-05 1.46740652072017e-05 2.76747604279775e-05 2.31999067267442e-09 -1.2919535547962e-09 1.61218125849605e-05" />
+                                <geom name="rq_left_outer_finger_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_finger_2844e146f6ee" group="2" contype="0" conaffinity="0" material="robot_rq_left_outer_finger_visual_0" />
+                                <geom name="rq_left_outer_finger_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_finger_f65ef753b2ec" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                                <body name="rq_left_inner_finger" pos="0 0.0817554015893473 -0.0282203446692936" quat="0.935013214336077 -0.354612872040649 0 0">
+                                  <joint name="rq_left_inner_finger_joint" type="hinge" axis="1 0 0" damping="0" armature=".0001" limited="true" range="-0.8757 0.8757" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                                  <inertial pos="0.000299999999999317 0.0160078233491243 -0.0136945669206257" mass="0.024707185902529575" fullinertia="6.45953413891762e-06 1.82708974093796e-06 5.47141268675659e-06 3.21664743889992e-21 -1.70610698359966e-21 1.60286717175354e-06" />
+                                  <geom name="rq_left_inner_finger_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_finger_16c447479410" group="2" contype="0" conaffinity="0" material="robot_rq_left_inner_finger_visual_0" />
+                                  <geom name="rq_left_inner_finger_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_finger_5bca2e46b5c7" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.05 .005 .0001" />
+                                  <body name="rq_left_inner_finger_pad" pos="0 0.0457554015893473 -0.0272203446692936" quat="1 0 0 0">
+                                    <inertial pos="0 0 0" mass="0.011878097742434895" fullinertia="2.37561954848698e-06 2.37561954848698e-06 2.37561954848698e-06 0 0 0" />
+                                    <geom name="rq_left_inner_finger_pad_visual_0" pos="0 0 0" type="box" size="0.0135 0.0325 0.00375" group="2" contype="0" conaffinity="0" material="robot_rq_left_inner_finger_pad_visual_0" />
+                                    <geom name="rq_left_inner_finger_pad_collision_0" pos="0 0 0" type="box" size="0.015 0.035 0.00375" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.05 .005 .0001" />
+                                    <site name="left_pad_site" size=".003" rgba=".9 .1 .1 .8" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rq_left_inner_knuckle" pos="0 -0.0127 0.06142" quat="0.410405017840091 0.911903350872051 0 0">
+                              <joint name="rq_left_inner_knuckle_joint" type="hinge" axis="1 0 0" damping="0" armature=".0001" limited="true" range="-0.8757 0.8757" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                              <inertial pos="0.000123011831763771 0.0507850843201817 0.00103968640075166" mass="0.064421420544071" fullinertia="6.22199416835657e-05 6.71593436838861e-06 6.73953450369121e-05 -5.78740972454286e-07 -1.51514616879951e-08 -1.27618459850509e-06" />
+                              <geom name="rq_left_inner_knuckle_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_knuckle_14d74c6340f7" group="2" contype="0" conaffinity="0" material="robot_rq_left_inner_knuckle_visual_0" />
+                              <geom name="rq_left_inner_knuckle_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_knuckle_9db90499fa97" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                            </body>
+                            <body name="rq_right_outer_knuckle" pos="0 0.030601 0.054905" quat="2.5130059572594e-17 5.58379759888602e-17 0.911903350872051 0.410405017840091">
+                              <joint name="rq_right_outer_knuckle_joint" type="hinge" axis="1 0 0" damping="0" armature=".0001" limited="true" range="-0.725 0.725" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                              <inertial pos="-0.000200000000003065 0.0199435877845359 0.0292245259211331" mass="0.020268745055135498" fullinertia="6.87333510470971e-06 4.435750889623e-06 2.89600468611041e-06 -3.75193585608375e-19 -4.60823579409042e-19 -2.89489619742539e-06" />
+                              <geom name="rq_right_outer_knuckle_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_knuckle_5f6f3623b90e" group="2" contype="0" conaffinity="0" material="robot_rq_right_outer_knuckle_visual_0" />
+                              <geom name="rq_right_outer_knuckle_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_knuckle_8186d96e006b" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                              <body name="rq_right_outer_finger" pos="0 0.01821998610742 0.0260018192872234" quat="1 0 0 0">
+                                <inertial pos="0.00030115855001899 0.0373907951953854 -0.0208027427000385" mass="0.05372283182297639" fullinertia="3.62325484577883e-05 1.46740652072017e-05 2.76747604279775e-05 2.31999067267442e-09 -1.2919535547962e-09 1.61218125849605e-05" />
+                                <geom name="rq_right_outer_finger_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_finger_2844e146f6ee" group="2" contype="0" conaffinity="0" material="robot_rq_right_outer_finger_visual_0" />
+                                <geom name="rq_right_outer_finger_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_outer_finger_f65ef753b2ec" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                                <body name="rq_right_inner_finger" pos="0 0.0817554015893473 -0.0282203446692936" quat="0.935013214336077 -0.354612872040649 0 0">
+                                  <joint name="rq_right_inner_finger_joint" type="hinge" axis="1 0 0" damping="0" armature=".0001" limited="true" range="-0.8757 0.8757" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                                  <inertial pos="0.000299999999999317 0.0160078233491243 -0.0136945669206257" mass="0.024707185902529575" fullinertia="6.45953413891762e-06 1.82708974093796e-06 5.47141268675659e-06 3.21664743889992e-21 -1.70610698359966e-21 1.60286717175354e-06" />
+                                  <geom name="rq_right_inner_finger_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_finger_16c447479410" group="2" contype="0" conaffinity="0" material="robot_rq_right_inner_finger_visual_0" />
+                                  <geom name="rq_right_inner_finger_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_finger_5bca2e46b5c7" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.05 .005 .0001" />
+                                  <body name="rq_right_inner_finger_pad" pos="0 0.0457554015893473 -0.0272203446692936" quat="1 0 0 0">
+                                    <inertial pos="0 0 0" mass="0.011878097742434895" fullinertia="2.37561954848698e-06 2.37561954848698e-06 2.37561954848698e-06 0 0 0" />
+                                    <geom name="rq_right_inner_finger_pad_visual_0" pos="0 0 0" type="box" size="0.0135 0.0325 0.00375" group="2" contype="0" conaffinity="0" material="robot_rq_right_inner_finger_pad_visual_0" />
+                                    <geom name="rq_right_inner_finger_pad_collision_0" pos="0 0 0" type="box" size="0.015 0.035 0.00375" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.05 .005 .0001" />
+                                    <site name="right_pad_site" size=".003" rgba=".1 .1 .9 .8" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rq_right_inner_knuckle" pos="0 0.0127 0.06142" quat="2.5130059572594e-17 5.58379759888602e-17 -0.911903350872051 -0.410405017840091">
+                              <joint name="rq_right_inner_knuckle_joint" type="hinge" axis="1 0 0" damping="0" armature=".0001" limited="true" range="-0.8757 0.8757" solreflimit=".002 1" solimplimit=".9999 .9999 .001" />
+                              <inertial pos="0.000123011831763771 0.0507850843201817 0.00103968640075166" mass="0.064421420544071" fullinertia="6.22199416835657e-05 6.71593436838861e-06 6.73953450369121e-05 -5.78740972454286e-07 -1.51514616879951e-08 -1.27618459850509e-06" />
+                              <geom name="rq_right_inner_knuckle_visual_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_knuckle_14d74c6340f7" group="2" contype="0" conaffinity="0" material="robot_rq_right_inner_knuckle_visual_0" />
+                              <geom name="rq_right_inner_knuckle_collision_0" pos="0 0 0" type="mesh" mesh="mesh_robotiq_2f_140_inner_knuckle_9db90499fa97" group="3" rgba="0 0 0 0" contype="2" conaffinity="5" condim="4" solref=".004 1" solimp=".95 .99 .001" friction=".6 .005 .0001" />
+                            </body>
+                            <body name="graspgen_base" pos="0 0 0" quat="0.707106781186548 0 0 0.707106781186547">
+                              <inertial pos="0 0 0" mass="1e-06" fullinertia="1e-09 1e-09 1e-09 0 0 0" />
+                              <site name="graspgen_base_site" size=".002" rgba="0 0 0 0" />
+                              <body name="grasp_tcp" pos="0 0 0.195" quat="1 0 0 0">
+                                <inertial pos="0 0 0" mass="1e-06" fullinertia="1e-09 1e-09 1e-09 0 0 0" />
+                                <site name="grasp_tcp_site" size=".002" rgba="0 0 0 0" />
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="feed_parcel_00" pos="0.990094011325598 -0.16 2.25650810441475" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_00_free" />
+      <inertial pos="0 0 0" mass="0.38956887073705937" diaginertia="0.000825810501627166 0.00137853115951833 0.00133302261563785" />
+      <geom name="feed_parcel_00_visual" type="mesh" mesh="mesh_object_b8266bdd6e54" pos="-2.38724900000001e-05 -7.36502150000019e-05 0.00018298307" material="parcel_material_32" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_00_collision" type="box" size="0.08521082889 0.054813161835 0.05792180802" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_01" pos="1.00441488437364 0 2.22907882352186" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_01_free" />
+      <inertial pos="0 0 0" mass="0.15" diaginertia="0.000182483394278156 0.000215908534745362 0.000325604891434271" />
+      <geom name="feed_parcel_01_visual" type="mesh" mesh="mesh_object_86664d03e908" pos="1.8225795e-05 5.25300400000019e-05 -0.000164384975000001" material="parcel_material_91" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_01_collision" type="box" size="0.059919114805 0.05405365399 0.026979072925" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_02" pos="0.996212025921205 0.16 2.24479005201063" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_02_free" />
+      <inertial pos="0 0 0" mass="0.23782709100255206" diaginertia="0.000303628440046593 0.000749186209886446 0.000735975370776322" />
+      <geom name="feed_parcel_02_visual" type="mesh" mesh="mesh_object_68d31c0622db" pos="-0.000105090179999996 -0.000666291325000002 -0.000270067294999999" material="parcel_material_20" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_02_collision" type="box" size="0.08632526524 0.042798291695 0.044702774215" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_03" pos="0.995438675193749 0.32 2.24627127834794" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_03_free" />
+      <inertial pos="0 0 0" mass="0.16044101085195203" diaginertia="0.000182075372577864 0.000361192614144533 0.000313246586723796" />
+      <geom name="feed_parcel_03_visual" type="mesh" mesh="mesh_object_b29d352ca12f" pos="-0.000632191194999993 0.000965915764999999 0.000236709845000002" material="parcel_material_25" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_03_collision" type="box" size="0.067847055535 0.035411949555 0.046373732865" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_04" pos="1.15026350949253 -0.12 2.33865101270388" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_04_free" />
+      <inertial pos="0 0 0" mass="0.23368878712407928" diaginertia="0.000379721577937352 0.000632914572452032 0.000513400552640417" />
+      <geom name="feed_parcel_04_visual" type="mesh" mesh="mesh_object_cee8d8091851" pos="9.91109499999532e-06 0.000116746639999998 -0.000108977625000003" material="parcel_material_31" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_04_collision" type="box" size="0.070147027415 0.04086830688 0.056608215525" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_05" pos="1.14965555446528 0.04 2.33981545073476" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_05_free" />
+      <inertial pos="0 0 0" mass="0.38956887073705937" diaginertia="0.000825810501627166 0.00137853115951833 0.00133302261563785" />
+      <geom name="feed_parcel_05_visual" type="mesh" mesh="mesh_object_b8266bdd6e54" pos="-2.38724900000001e-05 -7.36502150000019e-05 0.00018298307" material="parcel_material_32" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_05_collision" type="box" size="0.08521082889 0.054813161835 0.05792180802" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_06" pos="1.15500021833343 0.2 2.32957862466796" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_06_free" />
+      <inertial pos="0 0 0" mass="0.16044101085195203" diaginertia="0.000182075372577864 0.000361192614144533 0.000313246586723796" />
+      <geom name="feed_parcel_06_visual" type="mesh" mesh="mesh_object_b29d352ca12f" pos="-0.000632191194999993 0.000965915764999999 0.000236709845000002" material="parcel_material_25" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_06_collision" type="box" size="0.067847055535 0.035411949555 0.046373732865" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <body name="feed_parcel_07" pos="1.16397642751332 0.36 2.31238616984187" quat="0.971198490897378 0 -0.238271885203974 0">
+      <freejoint name="feed_parcel_07_free" />
+      <inertial pos="0 0 0" mass="0.15" diaginertia="0.000182483394278156 0.000215908534745362 0.000325604891434271" />
+      <geom name="feed_parcel_07_visual" type="mesh" mesh="mesh_object_86664d03e908" pos="1.8225795e-05 5.25300400000019e-05 -0.000164384975000001" material="parcel_material_91" group="2" contype="0" conaffinity="0" />
+      <geom name="feed_parcel_07_collision" type="box" size="0.059919114805 0.05405365399 0.026979072925" group="3" rgba="0 0 0 0" contype="4" conaffinity="7" condim="4" solref=".004 1" solimp=".95 .99 .001" friction="1.0 .005 .0001" priority="1" />
+    </body>
+    <camera name="rgbd" pos="0.9796 -0.68 3.1113" xyaxes="0.914917801572932 0.403640206576294 -0 -0.326222542374836 0.739437762716294 0.588906315058363" fovy="42.50000000990781" />
+    <camera name="overview" pos="3.9 -4.3 5" xyaxes="0.805521026073315 0.592567191594163 -0 -0.302082587002692 0.410643516706785 0.860301117525978" fovy="50.0" />
+    <camera name="overview_isaac" pos="4.5 -5.3 4" xyaxes="0.809066019593326 0.587717768949869 -0 -0.209552019341246 0.288474208443793 0.934275431686359" fovy="50.0" />
+    <camera name="feed" pos="1.1 -2.2 4.3" xyaxes="0.973688178796424 0.227884467377886 -0 -0.155393610968205 0.663954519591422 0.73144871425438" fovy="50" />
+    <camera name="pick_closeup" pos="1.35 -1.25 2.85" xyaxes="0.912509324514951 0.409055904092909 -0 -0.164906223926967 0.367867730298619 0.915138934979324" fovy="45" />
+    <camera name="video" pos="4.6 -5.2 5.7" xyaxes="0.86978293116478 0.493434547487712 -0 -0.251931297756896 0.444082287571478 0.859838091198459" fovy="55.0" />
+  </worldbody>
+  <equality>
+    <joint name="mimic_rq_left_inner_finger_joint" joint1="rq_left_inner_finger_joint" joint2="rq_finger_joint" polycoef="0 1 0 0 0" solref=".002 1" solimp=".99 .999 .001" />
+    <joint name="mimic_rq_left_inner_knuckle_joint" joint1="rq_left_inner_knuckle_joint" joint2="rq_finger_joint" polycoef="0 -1 0 0 0" solref=".002 1" solimp=".99 .999 .001" />
+    <joint name="mimic_rq_right_outer_knuckle_joint" joint1="rq_right_outer_knuckle_joint" joint2="rq_finger_joint" polycoef="0 -1 0 0 0" solref=".002 1" solimp=".99 .999 .001" />
+    <joint name="mimic_rq_right_inner_finger_joint" joint1="rq_right_inner_finger_joint" joint2="rq_finger_joint" polycoef="0 1 0 0 0" solref=".002 1" solimp=".99 .999 .001" />
+    <joint name="mimic_rq_right_inner_knuckle_joint" joint1="rq_right_inner_knuckle_joint" joint2="rq_finger_joint" polycoef="0 -1 0 0 0" solref=".002 1" solimp=".99 .999 .001" />
+    <weld name="payload_latch_00" body1="graspgen_base" body2="feed_parcel_00" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_01" body1="graspgen_base" body2="feed_parcel_01" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_02" body1="graspgen_base" body2="feed_parcel_02" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_03" body1="graspgen_base" body2="feed_parcel_03" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_04" body1="graspgen_base" body2="feed_parcel_04" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_05" body1="graspgen_base" body2="feed_parcel_05" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_06" body1="graspgen_base" body2="feed_parcel_06" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+    <weld name="payload_latch_07" body1="graspgen_base" body2="feed_parcel_07" active="false" solref=".002 1" solimp=".99 .999 .001" torquescale=".1" />
+  </equality>
+  <actuator>
+    <general name="joint_1_drive" joint="joint_1" gaintype="fixed" biastype="affine" gainprm="8000.0" biasprm="0 -8000.0 -350.0" forcelimited="true" forcerange="-500.0 500.0" ctrllimited="true" ctrlrange="-2.96705972839 2.96705972839" />
+    <general name="joint_2_drive" joint="joint_2" gaintype="fixed" biastype="affine" gainprm="8000.0" biasprm="0 -8000.0 -350.0" forcelimited="true" forcerange="-450.0 450.0" ctrllimited="true" ctrlrange="-1.3962634016 2.3561944902" />
+    <general name="joint_3_drive" joint="joint_3" gaintype="fixed" biastype="affine" gainprm="6000.0" biasprm="0 -6000.0 -250.0" forcelimited="true" forcerange="-200.0 200.0" ctrllimited="true" ctrlrange="-3.3161255788 1.1344640138" />
+    <general name="joint_4_drive" joint="joint_4" gaintype="fixed" biastype="affine" gainprm="3000.0" biasprm="0 -3000.0 -120.0" forcelimited="true" forcerange="-50.0 50.0" ctrllimited="true" ctrlrange="-3.31612557879 3.31612557879" />
+    <general name="joint_5_drive" joint="joint_5" gaintype="fixed" biastype="affine" gainprm="2000.0" biasprm="0 -2000.0 -80.0" forcelimited="true" forcerange="-50.0 50.0" ctrllimited="true" ctrlrange="-2.09439510239 2.09439510239" />
+    <general name="joint_6_drive" joint="joint_6" gaintype="fixed" biastype="affine" gainprm="2000.0" biasprm="0 -2000.0 -80.0" forcelimited="true" forcerange="-50.0 50.0" ctrllimited="true" ctrlrange="-6.28318530718 6.28318530718" />
+    <general name="rq_finger_joint_drive" joint="rq_finger_joint" gaintype="fixed" biastype="affine" gainprm="40.0" biasprm="0 -40.0 -1.0" forcelimited="true" forcerange="-25.0 25.0" ctrllimited="true" ctrlrange="0 0.7" />
+  </actuator>
+  <keyframe>
+    <key name="ready" qpos="-2.418 0.767 -0.308 0.037 1.15 -0.863 0 0 0 0 0 0 0.990094011325598 -0.16 2.25650810441475 0.971198490897378 0 -0.238271885203974 0 1.00441488437364 0 2.22907882352186 0.971198490897378 0 -0.238271885203974 0 0.996212025921205 0.16 2.24479005201063 0.971198490897378 0 -0.238271885203974 0 0.995438675193749 0.32 2.24627127834794 0.971198490897378 0 -0.238271885203974 0 1.15026350949253 -0.12 2.33865101270388 0.971198490897378 0 -0.238271885203974 0 1.14965555446528 0.04 2.33981545073476 0.971198490897378 0 -0.238271885203974 0 1.15500021833343 0.2 2.32957862466796 0.971198490897378 0 -0.238271885203974 0 1.16397642751332 0.36 2.31238616984187 0.971198490897378 0 -0.238271885203974 0" ctrl="-2.418 0.767 -0.308 0.037 1.15 -0.863 0" />
+    <key name="authored_zero" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0.990094011325598 -0.16 2.25650810441475 0.971198490897378 0 -0.238271885203974 0 1.00441488437364 0 2.22907882352186 0.971198490897378 0 -0.238271885203974 0 0.996212025921205 0.16 2.24479005201063 0.971198490897378 0 -0.238271885203974 0 0.995438675193749 0.32 2.24627127834794 0.971198490897378 0 -0.238271885203974 0 1.15026350949253 -0.12 2.33865101270388 0.971198490897378 0 -0.238271885203974 0 1.14965555446528 0.04 2.33981545073476 0.971198490897378 0 -0.238271885203974 0 1.15500021833343 0.2 2.32957862466796 0.971198490897378 0 -0.238271885203974 0 1.16397642751332 0.36 2.31238616984187 0.971198490897378 0 -0.238271885203974 0" ctrl="0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

@@ -1,0 +1,132 @@
+{
+ "32": {
+  "tris": 21892,
+  "bounds_min": [
+   -0.0851869564,
+   -0.05473951162,
+   -0.05810479109
+  ],
+  "bounds_max": [
+   0.08523470138,
+   0.054886812050000004,
+   0.05773882495
+  ],
+  "extents": [
+   0.17042165778,
+   0.10962632367,
+   0.11584361604000001
+  ],
+  "center": [
+   2.387249000000008e-05,
+   7.365021500000193e-05,
+   -0.00018298307
+  ],
+  "mass": 0.38956887073705937,
+  "obj": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/32/object.obj",
+  "tex": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/32/material_0.png"
+ },
+ "91": {
+  "tris": 16379,
+  "bounds_min": [
+   -0.0599373406,
+   -0.054106184030000004,
+   -0.02681468795
+  ],
+  "bounds_max": [
+   0.05990088901,
+   0.05400112395,
+   0.0271434579
+  ],
+  "extents": [
+   0.11983822961,
+   0.10810730798000001,
+   0.05395814585
+  ],
+  "center": [
+   -1.8225795000000045e-05,
+   -5.253004000000186e-05,
+   0.00016438497500000093
+  ],
+  "mass": 0.15,
+  "obj": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/91/object.obj",
+  "tex": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/91/material_0.png"
+ },
+ "20": {
+  "tris": 16138,
+  "bounds_min": [
+   -0.08622017506,
+   -0.04213200037,
+   -0.04443270692
+  ],
+  "bounds_max": [
+   0.08643035542,
+   0.04346458302,
+   0.04497284151
+  ],
+  "extents": [
+   0.17265053048,
+   0.08559658339000001,
+   0.08940554843000001
+  ],
+  "center": [
+   0.0001050901799999962,
+   0.000666291325000002,
+   0.00027006729499999896
+  ],
+  "mass": 0.23782709100255206,
+  "obj": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/20/object.obj",
+  "tex": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/20/material_0.png"
+ },
+ "25": {
+  "tris": 19058,
+  "bounds_min": [
+   -0.06721486434000001,
+   -0.03637786532,
+   -0.046610442710000005
+  ],
+  "bounds_max": [
+   0.06847924673,
+   0.034446033790000004,
+   0.04613702302
+  ],
+  "extents": [
+   0.13569411107,
+   0.07082389911,
+   0.09274746573
+  ],
+  "center": [
+   0.0006321911949999925,
+   -0.0009659157649999986,
+   -0.00023670984500000214
+  ],
+  "mass": 0.16044101085195203,
+  "obj": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/25/object.obj",
+  "tex": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/25/material_0.png"
+ },
+ "31": {
+  "tris": 24104,
+  "bounds_min": [
+   -0.07015693851,
+   -0.04098505352,
+   -0.0564992379
+  ],
+  "bounds_max": [
+   0.07013711632000001,
+   0.040751560240000005,
+   0.056717193150000005
+  ],
+  "extents": [
+   0.14029405483000001,
+   0.08173661376000001,
+   0.11321643105000001
+  ],
+  "center": [
+   -9.911094999995318e-06,
+   -0.00011674663999999835,
+   0.00010897762500000283
+  ],
+  "mass": 0.23368878712407928,
+  "obj": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/31/object.obj",
+  "tex": "/home/wbr/new_scene/source/data_new/merged_assets/OBJ/31/material_0.png"
+ }
+}

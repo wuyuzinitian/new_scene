@@ -1,0 +1,275 @@
+robot_cfg:
+  kinematics:
+    use_usd_kinematics: false
+    urdf_path: /data2/grasp_migration_runs/p1_er7_seat_v1/er7_910_robotiq_sim.urdf
+    base_link: base_link
+    ee_link: graspgen_base
+    asset_root_path: /data2/grasp_migration_runs/p1_er7_seat_v1
+    collision_link_names:
+    - adapter_link
+    - coupling_link
+    - rq_robotiq_140_base_link
+    - rq_left_outer_knuckle
+    - rq_left_outer_finger
+    - rq_left_inner_finger
+    - rq_left_inner_finger_pad
+    - rq_left_inner_knuckle
+    - rq_right_outer_knuckle
+    - rq_right_outer_finger
+    - rq_right_inner_finger
+    - rq_right_inner_finger_pad
+    - rq_right_inner_knuckle
+    - graspgen_base
+    - base_link
+    - link_1
+    - link_2
+    - link_3
+    - link_4
+    - link_5
+    - link_6
+    link_names:
+    - adapter_link
+    - coupling_link
+    - rq_robotiq_140_base_link
+    - rq_left_outer_knuckle
+    - rq_left_outer_finger
+    - rq_left_inner_finger
+    - rq_left_inner_finger_pad
+    - rq_left_inner_knuckle
+    - rq_right_outer_knuckle
+    - rq_right_outer_finger
+    - rq_right_inner_finger
+    - rq_right_inner_finger_pad
+    - rq_right_inner_knuckle
+    - graspgen_base
+    - base_link
+    - link_1
+    - link_2
+    - link_3
+    - link_4
+    - link_5
+    - link_6
+    collision_spheres: /data2/grasp_migration_runs/p1_er7_seat_v1/er7_spheres.yml
+    collision_sphere_buffer: 0.0
+    extra_collision_spheres:
+      graspgen_base: 128
+    self_collision_ignore:
+      adapter_link:
+      - coupling_link
+      - link_6
+      - rq_robotiq_140_base_link
+      coupling_link:
+      - adapter_link
+      - link_6
+      - rq_robotiq_140_base_link
+      rq_robotiq_140_base_link:
+      - adapter_link
+      - coupling_link
+      - link_6
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      rq_left_outer_knuckle:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_left_outer_finger:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_left_inner_finger:
+      - graspgen_base
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_left_inner_finger_pad:
+      - graspgen_base
+      - rq_left_inner_finger
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_left_inner_knuckle:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_right_outer_knuckle:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_robotiq_140_base_link
+      rq_right_outer_finger:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_right_inner_finger:
+      - graspgen_base
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger_pad
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_right_inner_finger_pad:
+      - graspgen_base
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_knuckle
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      rq_right_inner_knuckle:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_left_inner_knuckle
+      - rq_left_outer_finger
+      - rq_left_outer_knuckle
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      - rq_right_outer_finger
+      - rq_right_outer_knuckle
+      - rq_robotiq_140_base_link
+      graspgen_base:
+      - rq_left_inner_finger
+      - rq_left_inner_finger_pad
+      - rq_right_inner_finger
+      - rq_right_inner_finger_pad
+      base_link:
+      - link_1
+      link_1:
+      - base_link
+      - link_2
+      link_2:
+      - link_1
+      - link_3
+      link_3:
+      - link_2
+      - link_4
+      link_4:
+      - link_3
+      - link_5
+      link_5:
+      - link_4
+      - link_6
+      link_6:
+      - adapter_link
+      - coupling_link
+      - link_5
+      - rq_robotiq_140_base_link
+    self_collision_buffer:
+      adapter_link: 0.0
+      coupling_link: 0.0
+      rq_robotiq_140_base_link: 0.0
+      rq_left_outer_knuckle: 0.0
+      rq_left_outer_finger: 0.0
+      rq_left_inner_finger: 0.0
+      rq_left_inner_finger_pad: 0.0
+      rq_left_inner_knuckle: 0.0
+      rq_right_outer_knuckle: 0.0
+      rq_right_outer_finger: 0.0
+      rq_right_inner_finger: 0.0
+      rq_right_inner_finger_pad: 0.0
+      rq_right_inner_knuckle: 0.0
+      graspgen_base: 0.0
+      base_link: 0.0
+      link_1: 0.0
+      link_2: 0.0
+      link_3: 0.0
+      link_4: 0.0
+      link_5: 0.0
+      link_6: 0.0
+    lock_joints:
+      rq_finger_joint: 0.0
+    cspace:
+      joint_names:
+      - joint_1
+      - joint_2
+      - joint_3
+      - joint_4
+      - joint_5
+      - joint_6
+      retract_config:
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      - 0.0
+      null_space_weight:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      cspace_distance_weight:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      max_acceleration: 5.0
+      max_jerk: 500.0
+      position_limit_clip: 0.0

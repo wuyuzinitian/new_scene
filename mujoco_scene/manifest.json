@@ -1,0 +1,192 @@
+{
+  "model": "scene.xml",
+  "provenance": {
+    "static_geometry": "Collected_all USD box/cylinder prims (62 visual/collider pairs)",
+    "source_scene": "new_scene/source/Collected_all.zip",
+    "robot_kinematics": "source/p1.zip ER7 geometric URDF",
+    "robot_visual_meshes": "Estun reference visual OBJ mapped into P1 link frames",
+    "robot_collision_meshes": "source/p1.zip ER7 collision STL",
+    "parcels": "source/data_new/merged_assets/OBJ + cache/test_parcel_cache"
+  },
+  "source_scene": "new_scene/source/Collected_all.zip",
+  "source_robot_urdf": "assets/robot/er7_910_robotiq_sim.urdf",
+  "robot_base_position_world_m": [
+    1.55,
+    0.5,
+    2.22
+  ],
+  "robot_joint_names": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6"
+  ],
+  "gripper_joint_names": [
+    "rq_finger_joint"
+  ],
+  "gripper_mimic": [
+    "rq_left_inner_knuckle_joint",
+    "rq_left_inner_finger_joint",
+    "rq_right_outer_knuckle_joint",
+    "rq_right_inner_knuckle_joint",
+    "rq_right_inner_finger_joint"
+  ],
+  "ready_joints_rad": [
+    -2.418,
+    0.767,
+    -0.308,
+    0.037,
+    1.15,
+    -0.863
+  ],
+  "keyframes": [
+    "ready",
+    "authored_zero"
+  ],
+  "cameras": [
+    "rgbd",
+    "overview",
+    "overview_isaac",
+    "feed",
+    "pick_closeup",
+    "video"
+  ],
+  "physics_dt_s": 0.002,
+  "nq": 68,
+  "nv": 60,
+  "nu": 7,
+  "neq": 13,
+  "contact_masks": {
+    "static": "contype=1 conaffinity=3",
+    "robot": "contype=2 conaffinity=5",
+    "parcel": "contype=4 conaffinity=7",
+    "visual": "contype=0 conaffinity=0"
+  },
+  "parcel_source": "OBJ visual mesh + AABB box collision proxy; masses from USD conversion cache",
+  "feed_layout": "front staging on the outlet plate, 2x4 staggered",
+  "placement_belt": {
+    "release_pose": "fixed top-down at world (2.2322, 0, 2.31), lifted for the frame drop",
+    "behavior": "continuous +world-y conveyor at belt speed; parcels and frames ride together",
+    "belt_length_m": 6.4,
+    "zone_frames": {
+      "count": 18,
+      "pitch_m": 0.33,
+      "length_m": 0.3,
+      "markers": "visual-only"
+    },
+    "cleared_demo_props": [
+      "parcel_1",
+      "parcel_2"
+    ]
+  },
+  "payload_welds": [
+    "payload_latch_00: graspgen_base <-> feed_parcel_00 (inactive)",
+    "payload_latch_01: graspgen_base <-> feed_parcel_01 (inactive)",
+    "payload_latch_02: graspgen_base <-> feed_parcel_02 (inactive)",
+    "payload_latch_03: graspgen_base <-> feed_parcel_03 (inactive)",
+    "payload_latch_04: graspgen_base <-> feed_parcel_04 (inactive)",
+    "payload_latch_05: graspgen_base <-> feed_parcel_05 (inactive)",
+    "payload_latch_06: graspgen_base <-> feed_parcel_06 (inactive)",
+    "payload_latch_07: graspgen_base <-> feed_parcel_07 (inactive)"
+  ],
+  "feed_parcels": [
+    {
+      "index": 0,
+      "asset_id": "32",
+      "body": "feed_parcel_00",
+      "outlet_plate_u": -0.09,
+      "outlet_plate_v": -0.16,
+      "initial_position_world_m": [
+        0.990094,
+        -0.16,
+        2.256508
+      ]
+    },
+    {
+      "index": 1,
+      "asset_id": "91",
+      "body": "feed_parcel_01",
+      "outlet_plate_u": -0.09,
+      "outlet_plate_v": 0.0,
+      "initial_position_world_m": [
+        1.004415,
+        0.0,
+        2.229079
+      ]
+    },
+    {
+      "index": 2,
+      "asset_id": "20",
+      "body": "feed_parcel_02",
+      "outlet_plate_u": -0.09,
+      "outlet_plate_v": 0.16,
+      "initial_position_world_m": [
+        0.996212,
+        0.16,
+        2.24479
+      ]
+    },
+    {
+      "index": 3,
+      "asset_id": "25",
+      "body": "feed_parcel_03",
+      "outlet_plate_u": -0.09,
+      "outlet_plate_v": 0.32,
+      "initial_position_world_m": [
+        0.995439,
+        0.32,
+        2.246271
+      ]
+    },
+    {
+      "index": 4,
+      "asset_id": "31",
+      "body": "feed_parcel_04",
+      "outlet_plate_u": 0.09,
+      "outlet_plate_v": -0.12,
+      "initial_position_world_m": [
+        1.150264,
+        -0.12,
+        2.338651
+      ]
+    },
+    {
+      "index": 5,
+      "asset_id": "32",
+      "body": "feed_parcel_05",
+      "outlet_plate_u": 0.09,
+      "outlet_plate_v": 0.04,
+      "initial_position_world_m": [
+        1.149656,
+        0.04,
+        2.339815
+      ]
+    },
+    {
+      "index": 6,
+      "asset_id": "25",
+      "body": "feed_parcel_06",
+      "outlet_plate_u": 0.09,
+      "outlet_plate_v": 0.2,
+      "initial_position_world_m": [
+        1.155,
+        0.2,
+        2.329579
+      ]
+    },
+    {
+      "index": 7,
+      "asset_id": "91",
+      "body": "feed_parcel_07",
+      "outlet_plate_u": 0.09,
+      "outlet_plate_v": 0.36,
+      "initial_position_world_m": [
+        1.163976,
+        0.36,
+        2.312386
+      ]
+    }
+  ]
+}

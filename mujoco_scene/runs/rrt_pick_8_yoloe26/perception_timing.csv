@@ -1,0 +1,8 @@
+item,value_s
+segmentation_backend,yoloe26
+segmentation_bridge_s,0.1621
+segmentation_model_s,0.0461
+sam3_bridge_s,0.1621
+graspgen_inference_s,1.1102
+observation_prepare_s,0.3841
+end_to_end_s,1.8070

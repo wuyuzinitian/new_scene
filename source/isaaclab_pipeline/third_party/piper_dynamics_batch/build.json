@@ -1,0 +1,30 @@
+{
+  "source_sha256": "55bd97ad2cb25f02162a03f1c2d288401a43bce3901e4fc887abfc6ab4b2574f",
+  "binary_sha256": "14d4e95dbad3a1a0666e2119dc735222a4908df4006948b64e5d0b201b598d2d",
+  "binary": "_piper_dynamics_batch.cpython-311-x86_64-linux-gnu.so",
+  "pinocchio_version": "3.7.0",
+  "numpy_version": "2.3.5",
+  "python_cache_tag": "cpython-311",
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-DPINOCCHIO_ENABLE_TEMPLATE_INSTANTIATION",
+    "-shared",
+    "-fPIC",
+    "-I/data1/conda_envs/piper_dynamics_py311/lib/python3.11/site-packages/cmeel.prefix/include",
+    "-I/usr/include/eigen3",
+    "-I/data1/conda_envs/isaaclab510/include/python3.11",
+    "-I/data1/conda_envs/piper_dynamics_py311/lib/python3.11/site-packages/numpy/_core/include",
+    "/data1/Diffusion_Suction_piper/isaaclab_pipeline/third_party/piper_dynamics_batch/rnea_batch.cpp",
+    "-L/data1/conda_envs/piper_dynamics_py311/lib/python3.11/site-packages/cmeel.prefix/lib",
+    "-Wl,-rpath,/data1/conda_envs/piper_dynamics_py311/lib/python3.11/site-packages/cmeel.prefix/lib",
+    "-lpinocchio_default",
+    "-leigenpy",
+    "-lboost_python311",
+    "-o",
+    "/data1/Diffusion_Suction_piper/isaaclab_pipeline/third_party/piper_dynamics_batch/_piper_dynamics_batch.cpython-311-x86_64-linux-gnu.so.building"
+  ],
+  "scope": "Same Pinocchio RNEA, serial native batch; no sampling or model changes."
+}

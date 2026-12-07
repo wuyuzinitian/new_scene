@@ -1,0 +1,44 @@
+{
+  "video": "/home/wbr/new_scene/mujoco_scene/renders/transport_demo.mp4",
+  "fps": 25,
+  "every_steps": 20,
+  "frames": 467,
+  "physics_steps": 9350,
+  "simulation_duration_s": 18.7,
+  "camera": "video",
+  "width": 1280,
+  "height": 720,
+  "success": true,
+  "scripted": true,
+  "perception_stack": false,
+  "parcel_start": [
+    0.9898743088063187,
+    -0.15999999999999995,
+    2.2552631708395547
+  ],
+  "parcel_lifted": [
+    0.9890338403572856,
+    -0.1567438453915124,
+    2.397258586297235
+  ],
+  "parcel_final": [
+    2.207468973558156,
+    0.0035790145214539,
+    2.2579197343346586
+  ],
+  "grasp_contacts": [
+    [
+      "feed_parcel_00_collision",
+      "rq_left_inner_finger_pad_collision_0"
+    ],
+    [
+      "feed_parcel_00_collision",
+      "rq_right_inner_finger_pad_collision_0"
+    ],
+    [
+      "feed_parcel_00_collision",
+      "rq_right_inner_knuckle_collision_0"
+    ]
+  ],
+  "robot_scene_contacts": []
+}

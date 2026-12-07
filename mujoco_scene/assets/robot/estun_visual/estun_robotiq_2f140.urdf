@@ -1,0 +1,411 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="estun_ier7_910_mi_robotiq_2f140"><link name="base_footprint"><inertial><origin xyz="0 0 0" rpy="0 0 0" /><mass value="1e-06" /><inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09" /></inertial></link><link name="base_link"><inertial><origin xyz="-0.0260001979768 5.87999820709e-05 0.110500000417" rpy="0 0 0" /><mass value="13.0524757291" /><inertia ixx="0.116794458249" ixy="0" ixz="0" iyy="0.147141384764" iyz="0" izz="0.157686514364" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/base_link.obj" /></geometry><material name="estun_base_link"><color rgba="0.945100 0.941200 0.917600 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/base_link.stl" /></geometry></collision></link><link name="link1"><inertial><origin xyz="0.00826250016689 0.00119865313172 -0.0496283471584" rpy="0 0 0" /><mass value="11.2708593118" /><inertia ixx="0.125614218039" ixy="0" ixz="0" iyy="0.133026096331" iyz="0" izz="0.126979745039" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link1.obj" /></geometry><material name="estun_link1"><color rgba="0.945100 0.941200 0.917600 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link1.stl" /></geometry></collision></link><link name="link2"><inertial><origin xyz="-0.000831224024296 0.0053023993969 0.210000000894" rpy="0 0 0" /><mass value="13.9770198348" /><inertia ixx="0.438182205193" ixy="0" ixz="0" iyy="0.40521885741" iyz="0" izz="0.0865454179684" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link2.obj" /></geometry><material name="estun_link2"><color rgba="0.945100 0.941200 0.917600 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link2.stl" /></geometry></collision></link><link name="link3"><inertial><origin xyz="-0.00650000199676 -0.00419764965773 0.00999999791384" rpy="0 0 0" /><mass value="3.29979009256" /><inertia ixx="0.0120063551885" ixy="0" ixz="0" iyy="0.0192787489801" iyz="0" izz="0.0153911148884" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link3.obj" /></geometry><material name="estun_link3"><color rgba="0.945100 0.941200 0.917600 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link3.stl" /></geometry></collision></link><link name="link4"><inertial><origin xyz="5.96046447754e-08 5.2347779274e-05 0.290870569646" rpy="0 0 0" /><mass value="5.29984276194" /><inertia ixx="0.0788767073726" ixy="0" ixz="0" iyy="0.0755396351254" iyz="0" izz="0.0139757475892" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link4.obj" /></geometry><material name="estun_link4"><color rgba="0.945100 0.941200 0.917600 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link4.stl" /></geometry></collision></link><link name="link5"><inertial><origin xyz="1.49011611938e-08 5.6179240346e-05 0.0115002859384" rpy="0 0 0" /><mass value="0.741974216164" /><inertia ixx="0.00139265855465" ixy="0" ixz="0" iyy="0.00139274390273" iyz="0" izz="0.00109258799775" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link5.obj" /></geometry><material name="estun_link5"><color rgba="0.000000 0.619600 0.611800 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link5.stl" /></geometry></collision></link><link name="link6"><inertial><origin xyz="1.80676579475e-07 5.23496419191e-05 0.0775002799928" rpy="0 0 0" /><mass value="0.0632828162902" /><inertia ixx="2.90468158343e-05" ixy="0" ixz="0" iyy="2.90381598948e-05" iyz="0" izz="5.46676982857e-05" /></inertial><visual><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/visual_obj/link6.obj" /></geometry><material name="estun_link6"><color rgba="0.439200 0.439200 0.439200 1.000000" /></material></visual><collision><origin xyz="0 0 0" rpy="0 0 0" /><geometry><mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets_estun/meshes/collision/link6.stl" /></geometry></collision></link><joint name="joint1" type="revolute"><origin xyz="0 0 0.391" rpy="0 0 0" /><parent link="base_link" /><child link="link1" /><axis xyz="0 0 -1" /><limit lower="-2.9670597283903604" upper="2.9670597283903604" effort="500" velocity="5.846852994181004" /></joint><joint name="joint2" type="revolute"><origin xyz="0.04 0 0" rpy="0 0 0" /><parent link="link1" /><child link="link2" /><axis xyz="0 1 0" /><limit lower="-1.3962634015954636" upper="2.356194490192345" effort="450" velocity="5.759586531581287" /></joint><joint name="joint3" type="revolute"><origin xyz="0 0 0.43" rpy="0 0 0" /><parent link="link2" /><child link="link3" /><axis xyz="0 1 0" /><limit lower="-3.3161255787892263" upper="1.1344640137963142" effort="200" velocity="7.0685834705770345" /></joint><joint name="joint4" type="revolute"><origin xyz="0 -0.0 0.04" rpy="0 1.570796327 0" /><parent link="link3" /><child link="link4" /><axis xyz="0 0 -1" /><limit lower="-3.3161255787892263" upper="3.3161255787892263" effort="50" velocity="8.726646259971648" /></joint><joint name="joint5" type="revolute"><origin xyz="0 0 0.445" rpy="0 0 0" /><parent link="link4" /><child link="link5" /><axis xyz="0 1 0" /><limit lower="-2.0943951023931953" upper="2.0943951023931953" effort="50" velocity="7.853981633974483" /></joint><joint name="joint6" type="revolute"><origin xyz="0 0 0" rpy="0 0 0" /><parent link="link5" /><child link="link6" /><axis xyz="0 0 -1" /><limit lower="-6.283185307179586" upper="6.283185307179586" effort="50" velocity="12.304571226560023" /></joint><joint name="estun_mount_joint" type="fixed"><origin xyz="0 0 0" rpy="0 0 0" /><parent link="base_footprint" /><child link="base_link" /></joint><link name="adapter_link">
+    <inertial>
+      <origin xyz="-8.708914502488874e-05 -9.4056272575305e-06 0.005837381927988326" rpy="0 0 0" />
+      <mass value="0.1314871736369315" />
+      <inertia ixx="4.7565389650710524e-05" ixy="1.0770734022519861e-10" ixz="4.194102771315726e-08" iyy="4.7263101019092164e-05" iyz="-5.364124556977989e-09" izz="9.166497240033664e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/adapter_m.stl" />
+      </geometry>
+      <material name="adapter_teal">
+        <color rgba="0.15 0.55 0.61 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/adapter_m.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="coupling_link">
+    <inertial>
+      <origin xyz="0 0 0.00845" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="4e-05" ixy="0.0" ixz="0.0" iyy="4e-05" iyz="0.0" izz="7e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.00845" />
+      <geometry>
+        <cylinder radius=".0375" length="0.0169" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.00845" />
+      <geometry>
+        <cylinder radius=".0375" length="0.0169" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="grasp_tcp">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-06" />
+      <inertia ixx="1e-09" ixy="0.0" ixz="0.0" iyy="1e-09" iyz="0.0" izz="1e-09" />
+    </inertial>
+  </link>
+  <link name="graspgen_base">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-06" />
+      <inertia ixx="1e-09" ixy="0.0" ixz="0.0" iyy="1e-09" iyz="0.0" izz="1e-09" />
+    </inertial>
+  </link>
+  <link name="rq_left_inner_finger">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000299999999999317 0.0160078233491243 -0.0136945669206257" />
+      <mass value="0.024707185902529575" />
+      <inertia ixx="6.459534138917623e-06" ixy="3.2166474388999186e-21" ixz="-1.706106983599661e-21" iyy="1.827089740937965e-06" iyz="1.6028671717535419e-06" izz="5.471412686756592e-06" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_inner_finger.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_left_inner_finger_pad">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.027 0.065 0.0075" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.03 0.07 0.0075" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9 0.0 0.0 1" />
+      </material>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.011878097742434895" />
+      <inertia ixx="2.3756195484869787e-06" ixy="0.0" ixz="0.0" iyy="2.3756195484869787e-06" iyz="0.0" izz="2.3756195484869787e-06" />
+    </inertial>
+  </link>
+  <link name="rq_left_inner_knuckle">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000123011831763771 0.0507850843201817 0.00103968640075166" />
+      <mass value="0.064421420544071" />
+      <inertia ixx="6.221994168356569e-05" ixy="-5.78740972454286e-07" ixz="-1.5151461687995122e-08" iyy="6.715934368388609e-06" iyz="-1.2761845985050938e-06" izz="6.73953450369121e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_left_outer_finger">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00030115855001899 0.0373907951953854 -0.0208027427000385" />
+      <mass value="0.05372283182297639" />
+      <inertia ixx="3.623254845778833e-05" ixy="2.3199906726744175e-09" ixz="-1.2919535547962016e-09" iyy="1.467406520720172e-05" iyz="1.6121812584960508e-05" izz="2.7674760427977527e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_outer_finger.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_left_outer_knuckle">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.000200000000003065 0.0199435877845359 0.0292245259211331" />
+      <mass value="0.020268745055135498" />
+      <inertia ixx="6.87333510470971e-06" ixy="-3.7519358560837473e-19" ixz="-4.608235794090417e-19" iyy="4.435750889623005e-06" iyz="-2.8948961974253872e-06" izz="2.8960046861104088e-06" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_outer_knuckle.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_right_inner_finger">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000299999999999317 0.0160078233491243 -0.0136945669206257" />
+      <mass value="0.024707185902529575" />
+      <inertia ixx="6.459534138917623e-06" ixy="3.2166474388999186e-21" ixz="-1.706106983599661e-21" iyy="1.827089740937965e-06" iyz="1.6028671717535419e-06" izz="5.471412686756592e-06" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_finger.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_inner_finger.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_right_inner_finger_pad">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.027 0.065 0.0075" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9 0.9 0.9 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.03 0.07 0.0075" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9 0.0 0.0 1" />
+      </material>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.011878097742434895" />
+      <inertia ixx="2.3756195484869787e-06" ixy="0.0" ixz="0.0" iyy="2.3756195484869787e-06" iyz="0.0" izz="2.3756195484869787e-06" />
+    </inertial>
+  </link>
+  <link name="rq_right_inner_knuckle">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000123011831763771 0.0507850843201817 0.00103968640075166" />
+      <mass value="0.064421420544071" />
+      <inertia ixx="6.221994168356569e-05" ixy="-5.78740972454286e-07" ixz="-1.5151461687995122e-08" iyy="6.715934368388609e-06" iyz="-1.2761845985050938e-06" izz="6.73953450369121e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_inner_knuckle.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_inner_knuckle.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_right_outer_finger">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00030115855001899 0.0373907951953854 -0.0208027427000385" />
+      <mass value="0.05372283182297639" />
+      <inertia ixx="3.623254845778833e-05" ixy="2.3199906726744175e-09" ixz="-1.2919535547962016e-09" iyy="1.467406520720172e-05" iyz="1.6121812584960508e-05" izz="2.7674760427977527e-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_finger.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_outer_finger.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_right_outer_knuckle">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.000200000000003065 0.0199435877845359 0.0292245259211331" />
+      <mass value="0.020268745055135498" />
+      <inertia ixx="6.87333510470971e-06" ixy="-3.7519358560837473e-19" ixz="-4.608235794090417e-19" iyy="4.435750889623005e-06" iyz="-2.8948961974253872e-06" izz="2.8960046861104088e-06" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_outer_knuckle.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_outer_knuckle.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_robotiq_140_base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="8.625E-08 -4.6583E-06 0.03145" />
+      <mass value="0.5381253401232704" />
+      <inertia ixx="0.00047524269067482014" ixy="-1.0082604487688435e-09" ixz="-6.905688465496799e-10" iyy="0.00042362047788619805" iyz="-8.172606370704904e-08" izz="0.00032018600274507503" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/visual/2f_140/robotiq_2f_140_base_link.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.1 0.1 0.1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/robot_assets/robotiq_description/meshes/collision/2f_140/robotiq_2f_140_base_link.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rq_robotiq_base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.011878097742434895" />
+      <inertia ixx="2.3756195484869787e-06" ixy="0.0" ixz="0.0" iyy="2.3756195484869787e-06" iyz="0.0" izz="2.3756195484869787e-06" />
+    </inertial>
+  </link>
+  <joint name="adapter_fixed" type="fixed">
+    <parent link="link6" />
+    <child link="adapter_link" />
+    <origin xyz="0 0 0.08" rpy="0 0 0" />
+  </joint>
+  <joint name="coupling_fixed" type="fixed">
+    <parent link="adapter_link" />
+    <child link="coupling_link" />
+    <origin xyz="0 0 0.01" rpy="0 0 0" />
+  </joint>
+  <joint name="rq_robotiq_base_joint" type="fixed">
+    <parent link="coupling_link" />
+    <child link="rq_robotiq_base_link" />
+    <origin rpy="0.0 0.0 3.1415926535897927" xyz="0 0 0" />
+  </joint>
+  <joint name="rq_robotiq_140_base_joint" type="fixed">
+    <parent link="rq_robotiq_base_link" />
+    <child link="rq_robotiq_140_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0.0169" />
+  </joint>
+  <joint name="rq_finger_joint" type="revolute">
+    <origin rpy="2.2957963267948966 0 0" xyz="0 -0.030601 0.054905" />
+    <parent link="rq_robotiq_140_base_link" />
+    <child link="rq_left_outer_knuckle" />
+    <axis xyz="-1 0 0" />
+    <limit effort="14.0" lower="0" upper="0.7" velocity="2.0" />
+  </joint>
+  <joint name="rq_left_outer_finger_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.01821998610742 0.0260018192872234" />
+    <parent link="rq_left_outer_knuckle" />
+    <child link="rq_left_outer_finger" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="rq_left_inner_knuckle_joint" type="revolute">
+    <origin rpy="2.2957963267948966 0 0.0" xyz="0 -0.0127 0.06142" />
+    <parent link="rq_robotiq_140_base_link" />
+    <child link="rq_left_inner_knuckle" />
+    <axis xyz="1 0 0" />
+    <limit effort="14.0" lower="-0.8757" upper="0.8757" velocity="2.0" />
+    <mimic joint="rq_finger_joint" multiplier="-1" offset="0" />
+  </joint>
+  <joint name="rq_left_inner_finger_joint" type="revolute">
+    <origin rpy="-0.725 0 0" xyz="0 0.0817554015893473 -0.0282203446692936" />
+    <parent link="rq_left_outer_finger" />
+    <child link="rq_left_inner_finger" />
+    <axis xyz="1 0 0" />
+    <limit effort="14.0" lower="-0.8757" upper="0.8757" velocity="2.0" />
+    <mimic joint="rq_finger_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="rq_left_inner_finger_pad_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0457554015893473 -0.0272203446692936" />
+    <parent link="rq_left_inner_finger" />
+    <child link="rq_left_inner_finger_pad" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="rq_right_outer_knuckle_joint" type="revolute">
+    <origin rpy="2.2957963267948966 0 3.141592653589793" xyz="0 0.030601 0.054905" />
+    <parent link="rq_robotiq_140_base_link" />
+    <child link="rq_right_outer_knuckle" />
+    <axis xyz="1 0 0" />
+    <limit effort="14.0" lower="-0.725" upper="0.725" velocity="2.0" />
+    <mimic joint="rq_finger_joint" multiplier="-1" offset="0" />
+  </joint>
+  <joint name="rq_right_outer_finger_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.01821998610742 0.0260018192872234" />
+    <parent link="rq_right_outer_knuckle" />
+    <child link="rq_right_outer_finger" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <joint name="rq_right_inner_knuckle_joint" type="revolute">
+    <origin rpy="2.2957963267948966 0 -3.141592653589793" xyz="0 0.0127 0.06142" />
+    <parent link="rq_robotiq_140_base_link" />
+    <child link="rq_right_inner_knuckle" />
+    <axis xyz="1 0 0" />
+    <limit effort="14.0" lower="-0.8757" upper="0.8757" velocity="2.0" />
+    <mimic joint="rq_finger_joint" multiplier="-1" offset="0" />
+  </joint>
+  <joint name="rq_right_inner_finger_joint" type="revolute">
+    <origin rpy="-0.725 0 0" xyz="0 0.0817554015893473 -0.0282203446692936" />
+    <parent link="rq_right_outer_finger" />
+    <child link="rq_right_inner_finger" />
+    <axis xyz="1 0 0" />
+    <limit effort="14.0" lower="-0.8757" upper="0.8757" velocity="2.0" />
+    <mimic joint="rq_finger_joint" multiplier="1" offset="0" />
+  </joint>
+  <joint name="rq_right_inner_finger_pad_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="0 0.0457554015893473 -0.0272203446692936" />
+    <parent link="rq_right_inner_finger" />
+    <child link="rq_right_inner_finger_pad" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <joint name="graspgen_base_fixed" type="fixed">
+    <parent link="rq_robotiq_140_base_link" />
+    <child link="graspgen_base" />
+    <origin xyz="0 0 0" rpy="0 0 1.5707963267948966" />
+  </joint>
+  <joint name="grasp_tcp_fixed" type="fixed">
+    <parent link="graspgen_base" />
+    <child link="grasp_tcp" />
+    <origin xyz="0 0 0.195" rpy="0 0 0" />
+  </joint>
+</robot>

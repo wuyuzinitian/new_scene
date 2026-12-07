@@ -1,0 +1,25 @@
+{
+  "parameter_scope": "simulation_only_not_hardware_certified",
+  "joint_names": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6"],
+  "effort_limits_nm": [16, 16, 16, 16, 16, 16],
+  "velocity_limits_rad_s": [5, 5, 5, 5, 5, 5],
+  "velocity_limits_source": "Same Piper URDF arm limits as the preserved suction baseline",
+  "joint_acceleration_limits_rad_s2": [5, 5, 5, 5, 5, 5],
+  "armature_kg_m2": [0.005, 0.005, 0.005, 0.005, 0.005, 0.005],
+  "gravity_base_m_s2": [0, 0, -9.81],
+  "robot_gravity_enabled": true,
+  "attachment_frame": "graspgen_base",
+  "path_interpolation": "natural",
+  "payload": null,
+  "sources": {
+    "arm_limits": "Existing Piper simulation contract; not certified hardware maxima",
+    "gripper_joint_poses": "All six live gripper angles must be supplied in every timing request",
+    "tool_inertia": "Same articulated URDF used by PhysX; adapter CAD density estimate; vendor-link inertias; assumed coupling mass",
+    "payload": "Explicit current carried parcel spatial inertia required after physical grasp verification"
+  },
+  "unmodelled": [
+    "Unidentified real drive friction, torque-speed curve and thermal derating",
+    "Real Robotiq drive bandwidth and grasp friction/compliance",
+    "Certified robot wrist/payload limits"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "robot_base_m": [
+    1.55,
+    0.5,
+    2.22
+  ],
+  "robot_axes_world": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "feed_dimensions_m": [
+    3.0,
+    1.0,
+    0.019999999552965164
+  ],
+  "feed_center_m": [
+    -0.44596219062805176,
+    0.0,
+    1.4413397312164307
+  ],
+  "feed_axes_world": [
+    [
+      0.8660253513624241,
+      0.0,
+      0.5000000907975817
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -0.5000000907975817,
+      0.0,
+      0.8660253513624242
+    ]
+  ],
+  "placement_belt": {
+    "center_m": [
+      2.232224941253662,
+      0.0,
+      2.190000057220459
+    ],
+    "dimensions_m": [
+      2.4000000953674316,
+      0.6000000238418579,
+      0.019999999552965164
+    ],
+    "axes_world": [
+      [
+        3.029462689596585e-07,
+        0.9999999999999541,
+        0.0
+      ],
+      [
+        -0.9999999999999541,
+        3.029462689596585e-07,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "authored_rgbd_camera_count": 0,
+  "gripper_aperture_m": 0.128,
+  "parcels": [
+    {
+      "name": "parcel_1",
+      "center_m": [
+        2.232224702835083,
+        -0.6499999761581421,
+        2.2900000512599945
+      ],
+      "dimensions_m": [
+        0.3400000035762787,
+        0.300000011920929,
+        0.18000000715255737
+      ],
+      "minimum_top_opposed_span_m": 0.300000011920929,
+      "within_aperture": false,
+      "over_feed_footprint": false
+    },
+    {
+      "name": "parcel_2",
+      "center_m": [
+        2.232225179672241,
+        0.6499999761581421,
+        2.2800000458955765
+      ],
+      "dimensions_m": [
+        0.23999999463558197,
+        0.2199999988079071,
+        0.1599999964237213
+      ],
+      "minimum_top_opposed_span_m": 0.2199999988079071,
+      "within_aperture": false,
+      "over_feed_footprint": false
+    }
+  ],
+  "joint_limit_differences": [
+    {
+      "joint": "joint_2",
+      "scene_deg": [
+        -79.99999237060547,
+        135.0
+      ],
+      "urdf_deg": [
+        -80.00000000025992,
+        80.00000000025992
+      ]
+    },
+    {
+      "joint": "joint_3",
+      "scene_deg": [
+        -190.0,
+        65.0
+      ],
+      "urdf_deg": [
+        -65.00000000021117,
+        65.00000000021117
+      ]
+    }
+  ],
+  "source": "Asset geometry only, not runtime perception or collision proof",
+  "assembly_urdf": "/data2/grasp_migration_runs/p1_er7_seat_v1/er7_910_robotiq_sim.urdf",
+  "flange_to_graspgen_base": [
+    [
+      -7.885984946898293e-16,
+      1.0,
+      0.0,
+      2.7428059823383597e-17
+    ],
+    [
+      -1.0,
+      -7.885984946898293e-16,
+      -0.0,
+      9.466330862652142e-30
+    ],
+    [
+      0.0,
+      1.6310039093418842e-28,
+      1.0,
+      0.03490000000000004
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "adapter_offset_m": 0.008,
+  "adapter_seat_m": 0.0064,
+  "assembly_scope": "Simulation prototype, not a verified physical adapter"
+}

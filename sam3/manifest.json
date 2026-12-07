@@ -1,0 +1,38 @@
+{
+  "model_dir": "/data1/dataengine/Sam_Model",
+  "prompts": [
+    "package",
+    "box",
+    "parcel",
+    "object"
+  ],
+  "image_shape": [
+    1,
+    3,
+    1008,
+    1008
+  ],
+  "output_shapes": [
+    [
+      4,
+      200,
+      288,
+      288
+    ],
+    [
+      4,
+      200,
+      4
+    ],
+    [
+      4,
+      200
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "exported": true,
+  "torch": "2.9.0+cu130"
+}

@@ -1,0 +1,7 @@
+{
+  "cycle": 5,
+  "result": "released_on_conveyor",
+  "ok": true,
+  "source": "perception_source",
+  "perception_only": true
+}

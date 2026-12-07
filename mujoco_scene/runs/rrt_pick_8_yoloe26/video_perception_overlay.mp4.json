@@ -1,0 +1,12 @@
+{
+  "video": "/home/wbr/new_scene/mujoco_scene/runs/rrt_pick_8_yoloe26/video_perception_overlay.mp4",
+  "frames": 759,
+  "fps": 50.0,
+  "width": 1920,
+  "height": 1080,
+  "duration_s": 15.18,
+  "backend": "yoloe26",
+  "perception_e2e_s": 0.5015,
+  "ee_trail_points": 759,
+  "ee_trail_csv": "runs/rrt_pick_8_yoloe26/ee_trajectory.csv"
+}

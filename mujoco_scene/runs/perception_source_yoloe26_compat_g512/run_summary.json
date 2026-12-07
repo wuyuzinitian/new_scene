@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "scope": "SAM3+GraspGen source run for the front-staged MuJoCo scene",
+  "seed": 42,
+  "perception_dir": "/home/wbr/new_scene/mujoco_scene/runs/perception_source_yoloe26_g512/perception",
+  "planning_dir": "/home/wbr/new_scene/mujoco_scene/planning",
+  "robot_base_world_m": [
+    1.55,
+    0.5,
+    2.22
+  ],
+  "events": [
+    {
+      "cycle": 0,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_05",
+      "score": 0.10843559354543686
+    },
+    {
+      "cycle": 1,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_04",
+      "score": 0.6395264267921448
+    },
+    {
+      "cycle": 2,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_06",
+      "score": 0.25977346301078796
+    },
+    {
+      "cycle": 3,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_02",
+      "score": 0.17590995132923126
+    },
+    {
+      "cycle": 4,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_07",
+      "score": 0.30047881603240967
+    },
+    {
+      "cycle": 5,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_00",
+      "score": 0.871931254863739
+    },
+    {
+      "cycle": 6,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_03",
+      "score": 0.13858792185783386
+    },
+    {
+      "cycle": 7,
+      "result": "released_on_conveyor",
+      "ok": true,
+      "parcel": "feed_parcel_01",
+      "score": 0.356640100479126
+    }
+  ],
+  "passes": 8,
+  "failed": []
+}

@@ -1,0 +1,453 @@
+{
+  "model": "GraspGen/robotiq_2f_140",
+  "source": "RGB-D + SAM3 only",
+  "model_input_points": 2048,
+  "model_training_point_budget": 2048,
+  "model_input_points_per_instance": [
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "model_input_instance_ranks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model_input_mode": "official-filtered-batch",
+  "model_input_preprocessing": [
+    {
+      "raw_observed_points": 21586,
+      "filtered_points": 21576,
+      "filter_wall_s": 0.14741725201020017,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 22043,
+      "filtered_points": 22043,
+      "filter_wall_s": 0.15129865298513323,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 9353,
+      "filtered_points": 9332,
+      "filter_wall_s": 0.0831871289992705,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 4790,
+      "filtered_points": 4731,
+      "filter_wall_s": 0.054961779998848215,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 19554,
+      "filtered_points": 19554,
+      "filter_wall_s": 0.1382712030026596,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 10683,
+      "filtered_points": 10681,
+      "filter_wall_s": 0.07782986902748235,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 8040,
+      "filtered_points": 8030,
+      "filter_wall_s": 0.06355215498479083,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    },
+    {
+      "raw_observed_points": 5644,
+      "filtered_points": 5613,
+      "filter_wall_s": 0.058356373017886654,
+      "model_wall_s": 0.0,
+      "filter_backend": "kdtree_cpu",
+      "filter_frame": "camera",
+      "filter_passes": 2,
+      "sampling_after_filter": true
+    }
+  ],
+  "model_input_instances": 8,
+  "model_instance_batch_size": 2,
+  "all_instances_predicted": true,
+  "model_points_unit": "m",
+  "model_pose_frame": "gripper_base",
+  "model_pose_convention": "approach +Z; closing X; not suction-normal candidates",
+  "observed_width_is_lower_bound": true,
+  "actual_closed_aperture_check_required": true,
+  "selected_sam_instance": 9,
+  "instance_height_quantile95_robot_m": [
+    0.0975326187806924,
+    0.12591481667794072,
+    0.19518333450794417,
+    0.19315525609489628,
+    0.11946720756401391,
+    0.042693160038213135,
+    0.09112142342878829,
+    0.17547242785941253,
+    0.19519142741264076,
+    0.19315557196360988,
+    0.1260689443095977,
+    0.04269585098729188,
+    0.11946772835509802,
+    0.09752642524308629,
+    0.09110259764340117,
+    0.1754730934823026,
+    0.09754206192507714,
+    0.19519378082907107,
+    0.12585681711651986,
+    0.1194615904770286,
+    0.19315328348061261,
+    0.04269199836116502,
+    0.09111547331906004,
+    0.1754728872054464
+  ],
+  "instance_confidence": [
+    0.951171875,
+    0.8984375,
+    0.951171875,
+    0.9560546875,
+    0.95654296875,
+    0.91552734375,
+    0.53369140625,
+    0.94921875,
+    0.94091796875,
+    0.95849609375,
+    0.9609375,
+    0.218017578125,
+    0.2496337890625,
+    0.4794921875,
+    0.962890625,
+    0.95751953125,
+    0.9541015625,
+    0.94384765625,
+    0.2203369140625,
+    0.2108154296875,
+    0.212890625,
+    0.214111328125,
+    0.215576171875,
+    0.203125,
+    0.209228515625,
+    0.217529296875,
+    0.2196044921875
+  ],
+  "distinct_sam_indices": [
+    9,
+    10,
+    17,
+    1,
+    14,
+    15,
+    16,
+    5
+  ],
+  "instance_deduplication": "confidence-first IoU; distinct parcels ranked by height",
+  "instance_geometry_support": [
+    {
+      "mask_index": 0,
+      "passed": true,
+      "foreground_points": 10675,
+      "mask_pixels": 12826,
+      "foreground_fraction": 0.8322937782629035,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 1,
+      "passed": true,
+      "foreground_points": 4790,
+      "mask_pixels": 4790,
+      "foreground_fraction": 1.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 2,
+      "passed": true,
+      "foreground_points": 21620,
+      "mask_pixels": 23177,
+      "foreground_fraction": 0.9328213314924279,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 3,
+      "passed": true,
+      "foreground_points": 22058,
+      "mask_pixels": 22076,
+      "foreground_fraction": 0.9991846348976264,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 4,
+      "passed": true,
+      "foreground_points": 19531,
+      "mask_pixels": 23467,
+      "foreground_fraction": 0.832275109728555,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 5,
+      "passed": true,
+      "foreground_points": 5644,
+      "mask_pixels": 5692,
+      "foreground_fraction": 0.9915671117357695,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 6,
+      "passed": false,
+      "foreground_points": 0,
+      "mask_pixels": 1764,
+      "foreground_fraction": 0.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 7,
+      "passed": true,
+      "foreground_points": 8066,
+      "mask_pixels": 8464,
+      "foreground_fraction": 0.9529773156899811,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 8,
+      "passed": true,
+      "foreground_points": 9361,
+      "mask_pixels": 9362,
+      "foreground_fraction": 0.999893185216834,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 9,
+      "passed": true,
+      "foreground_points": 21586,
+      "mask_pixels": 23143,
+      "foreground_fraction": 0.9327226375145833,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 10,
+      "passed": true,
+      "foreground_points": 22043,
+      "mask_pixels": 22060,
+      "foreground_fraction": 0.9992293744333636,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 11,
+      "passed": true,
+      "foreground_points": 4919,
+      "mask_pixels": 4919,
+      "foreground_fraction": 1.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 12,
+      "passed": true,
+      "foreground_points": 5672,
+      "mask_pixels": 5845,
+      "foreground_fraction": 0.9704020530367836,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 13,
+      "passed": false,
+      "foreground_points": 0,
+      "mask_pixels": 1780,
+      "foreground_fraction": 0.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 14,
+      "passed": true,
+      "foreground_points": 19554,
+      "mask_pixels": 23474,
+      "foreground_fraction": 0.8330067308511545,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 15,
+      "passed": true,
+      "foreground_points": 10683,
+      "mask_pixels": 12827,
+      "foreground_fraction": 0.8328525765962423,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 16,
+      "passed": true,
+      "foreground_points": 8040,
+      "mask_pixels": 8431,
+      "foreground_fraction": 0.9536235322025857,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 17,
+      "passed": true,
+      "foreground_points": 9353,
+      "mask_pixels": 9355,
+      "foreground_fraction": 0.9997862105825761,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 18,
+      "passed": true,
+      "foreground_points": 10664,
+      "mask_pixels": 12807,
+      "foreground_fraction": 0.8326696337940189,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 19,
+      "passed": true,
+      "foreground_points": 21586,
+      "mask_pixels": 23141,
+      "foreground_fraction": 0.9328032496434899,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 20,
+      "passed": true,
+      "foreground_points": 4805,
+      "mask_pixels": 4805,
+      "foreground_fraction": 1.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 21,
+      "passed": true,
+      "foreground_points": 19512,
+      "mask_pixels": 23473,
+      "foreground_fraction": 0.8312529288970306,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 22,
+      "passed": true,
+      "foreground_points": 22066,
+      "mask_pixels": 22075,
+      "foreground_fraction": 0.9995922989807474,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 23,
+      "passed": false,
+      "foreground_points": 0,
+      "mask_pixels": 1765,
+      "foreground_fraction": 0.0,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 24,
+      "passed": true,
+      "foreground_points": 5652,
+      "mask_pixels": 5701,
+      "foreground_fraction": 0.9914050166637433,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 25,
+      "passed": true,
+      "foreground_points": 8047,
+      "mask_pixels": 8453,
+      "foreground_fraction": 0.9519697148941204,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    },
+    {
+      "mask_index": 26,
+      "passed": true,
+      "foreground_points": 9366,
+      "mask_pixels": 9369,
+      "foreground_fraction": 0.9996797950688441,
+      "criterion": "At least half of the observed mask has valid nonrobot workspace depth"
+    }
+  ],
+  "selected_instance_rank": 0,
+  "distinct_instance_count": 8,
+  "robot_self_filter": {
+    "box_count": 20,
+    "removed_points": 0,
+    "urdf_sha256": "13031dad5c20c1e9e3de21fe2dae27d91179d4f2eab72647ee55c88e4a5f3f44",
+    "source": "URDF bounds and measured robot joints"
+  },
+  "retained_candidates": 1024,
+  "width_limit_m": 0.128,
+  "width_is_observed_geometry_estimate": false,
+  "original_predictions_preserved": true,
+  "width_estimate_filter_enabled": false,
+  "pose_nms_enabled": false,
+  "sam_pid": 593559,
+  "worker_pid": 593509,
+  "checkpoints": {
+    "/home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/models/graspgen/graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd",
+    "/home/wbr/piper_grasp_v2_mujoco_fixed_20261117/source/models/graspgen/graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d"
+  },
+  "observation_cache": {
+    "enabled": true,
+    "hit": false,
+    "frame_key": "d3aae16e6a17d7dd1203cecc9c1c10117b284ad64690b33e531a9be54730682c",
+    "source_request_id": "p1_perception_source",
+    "source_geometry_cpu_s": 0.42722841797512956,
+    "source_sam_report": {
+      "sam_bridge_wall_s": 1.6252598869905341
+    }
+  },
+  "projection_roi_xyxy": [
+    637,
+    0,
+    1259,
+    720
+  ],
+  "timings": {
+    "geometry_cpu_s": 0.42722841797512956,
+    "graspgen_inference_synchronized_wall_s": 0.8650976789940614,
+    "graspgen_outlier_filter_wall_s": 0.17685962101677433,
+    "graspgen_outlier_filter_instance_sum_s": 0.7748744140262716,
+    "graspgen_prepare_and_model_wall_s": 1.0419573000108358,
+    "observation_prepare_wall_s": 1.7301978250034153,
+    "sam_report": {
+      "sam_bridge_wall_s": 1.6252598869905341
+    },
+    "end_to_end_wall_s": 2.8910953079757746
+  },
+  "h5_used": false,
+  "diffusion_suction_used": false,
+  "gt_used": false
+}

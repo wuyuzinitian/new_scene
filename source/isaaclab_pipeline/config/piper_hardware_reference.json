@@ -1,0 +1,29 @@
+{
+  "parameter_scope": "incomplete_hardware_reference_not_executable",
+  "reviewed_at": "2026-10-23",
+  "user_supplied_interface_limits": {
+    "acceleration_mode_max_input_rad_s2": 5.0,
+    "mit_mode_max_input_torque_nm": 16.0,
+    "source": "User supplied 2026-10-23; interface input ranges, not manufacturer motor ratings"
+  },
+  "model": "PiPER standard; installed hardware variant and firmware unconfirmed",
+  "joint_names": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6"],
+  "velocity_limits_rad_s": [3.141592653589793, 3.4033920413889427, 3.141592653589793, 3.9269908169872414, 3.9269908169872414, 3.9269908169872414],
+  "velocity_limits_source": "https://www.agilex.ai/products/piper ; J1/J3 180 deg/s, J2 195 deg/s, J4-J6 225 deg/s",
+  "effort_limits_nm": null,
+  "armature_kg_m2": null,
+  "gravity_base_m_s2": [0, 0, -9.81],
+  "robot_gravity_enabled": true,
+  "payload": null,
+  "attachment_wrench_limits": null,
+  "sources": {
+    "firmware_torque_encoding": "https://github.com/agilexrobotics/pyAgxArm/blob/master/docs/piper/firmware_reference.md",
+    "firmware_torque_coefficients": "https://raw.githubusercontent.com/agilexrobotics/pyAgxArm/master/pyAgxArm/api/constants.py"
+  },
+  "warnings": [
+    "Published velocity maxima do not establish simultaneous loaded performance.",
+    "SDK feedforward command ranges are not rated or peak actuator torque specifications.",
+    "Do not substitute simulation 100 Nm effort or 0.005 kg m2 armature for missing hardware data.",
+    "Actual robot variant, firmware, torque-speed envelope, friction, tool inertias and suction wrench capability remain unverified."
+  ]
+}

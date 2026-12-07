@@ -1,0 +1,59 @@
+{
+  "video": "/home/wbr/new_scene/mujoco_scene/renders/video_perception_overlay.mp4",
+  "frames": 527,
+  "fps": 25.0,
+  "main_video": "runs/rrt_pick_8_belt/video.mp4",
+  "source_run": "/home/wbr/new_scene/mujoco_scene/runs/perception_source_seed42",
+  "stage_timeline": "runs/rrt_pick_8_belt/stage_timeline.csv",
+  "segments": [
+    {
+      "parcel": 5,
+      "start": 0.5,
+      "end": 2.97,
+      "cycle": 0
+    },
+    {
+      "parcel": 4,
+      "start": 2.97,
+      "end": 5.556,
+      "cycle": 1
+    },
+    {
+      "parcel": 6,
+      "start": 5.556,
+      "end": 8.226,
+      "cycle": 2
+    },
+    {
+      "parcel": 7,
+      "start": 8.226,
+      "end": 10.802,
+      "cycle": 3
+    },
+    {
+      "parcel": 0,
+      "start": 10.802,
+      "end": 13.546,
+      "cycle": 4
+    },
+    {
+      "parcel": 2,
+      "start": 13.546,
+      "end": 16.222,
+      "cycle": 5
+    },
+    {
+      "parcel": 3,
+      "start": 16.222,
+      "end": 18.932,
+      "cycle": 6
+    },
+    {
+      "parcel": 1,
+      "start": 18.932,
+      "end": 21.604,
+      "cycle": 7
+    }
+  ],
+  "total": 8
+}

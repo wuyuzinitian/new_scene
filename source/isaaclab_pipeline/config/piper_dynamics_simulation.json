@@ -1,0 +1,22 @@
+{
+  "parameter_scope": "simulation_only_not_hardware_certified",
+  "joint_names": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6"],
+  "effort_limits_nm": [16, 16, 16, 16, 16, 16],
+  "armature_kg_m2": [0.005, 0.005, 0.005, 0.005, 0.005, 0.005],
+  "gravity_base_m_s2": [0, 0, -9.81],
+  "robot_gravity_enabled": true,
+  "payload": null,
+  "sources": {
+    "effort_limits_nm": "User supplied MIT command maximum, imposed as simulator actuator ceiling; not manufacturer peak torque certification",
+    "armature_kg_m2": "piper_asset.PIPER_ACTUATOR_ARMATURE",
+    "tool_inertia": "Generated URDF simplification, not CAD mass properties",
+    "robot_gravity_enabled": "scene2_conveyor.py enables robot-link and parcel gravity",
+    "payload": "null means empty arm; loaded trajectories require an explicit payload"
+  },
+  "unmodelled": [
+    "PhysX joint friction coefficient 0.3 is not a known Coulomb torque in Nm",
+    "Motor torque-speed curve and thermal derating",
+    "Vacuum attachment wrench limits and compliance",
+    "Physical actuator feedback dynamics"
+  ]
+}

@@ -1,0 +1,1325 @@
+[
+  {
+    "name": "/World/conveyor_module/conveyor_frame/collisions/mesh_0/box",
+    "center": [
+      -1.9659620649138,
+      -1.0799999833106995,
+      -0.8306217334749895
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      3.0999999046325684,
+      0.1599999964237213,
+      0.1599999964237213
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_frame/collisions/mesh_1/box",
+    "center": [
+      -1.9659620649138,
+      0.07999998331069946,
+      -0.8306217334749895
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      3.0999999046325684,
+      0.1599999964237213,
+      0.1599999964237213
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_frame/collisions/mesh_2/box",
+    "center": [
+      -1.9859620792745414,
+      -0.5,
+      -0.7959807008376045
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      2.900000095367431,
+      0.6000000238418579,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_belt/collisions/mesh_0/box",
+    "center": [
+      -1.9959621906280518,
+      -0.5,
+      -0.7786602687835695
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      3.0,
+      1.0,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_0/box",
+    "center": [
+      -2.965192238986492,
+      -1.0799999833106995,
+      -1.8424522888660433
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      0.7150959968566895
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_1/box",
+    "center": [
+      -2.965192238986492,
+      -1.0799999833106995,
+      -2.2100002982467415
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_2/box",
+    "center": [
+      -2.965192238986492,
+      0.07999998331069946,
+      -1.8424522888660433
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      0.7150959968566895
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_3/box",
+    "center": [
+      -2.965192238986492,
+      0.07999998331069946,
+      -2.2100002982467415
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_4/box",
+    "center": [
+      -0.8867312476038933,
+      -1.0799999833106995,
+      -1.2424522948265078
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      1.9150960445404053
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_5/box",
+    "center": [
+      -0.8867312476038933,
+      -1.0799999833106995,
+      -2.2100002982467415
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_6/box",
+    "center": [
+      -0.8867312476038933,
+      0.07999998331069946,
+      -1.2424522948265078
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      1.9150960445404053
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_7/box",
+    "center": [
+      -0.8867312476038933,
+      0.07999998331069946,
+      -2.2100002982467415
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_8/box",
+    "center": [
+      -2.965192238986492,
+      -0.5,
+      -1.8149473083019259
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.05999999865889549,
+      1.0800000429153442,
+      0.05999999865889549
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_9/box",
+    "center": [
+      -0.8867312476038933,
+      -0.5,
+      -1.1549473118782045
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.05999999865889549,
+      1.0800000429153442,
+      0.05999999865889549
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_10/box",
+    "center": [
+      -1.925962220132351,
+      -1.0799999833106995,
+      -1.484947295188904
+    ],
+    "quaternion_wxyz": [
+      0.9882058501243591,
+      0.0,
+      -0.15313130894755866,
+      0.0
+    ],
+    "dimensions": [
+      2.1807339191436768,
+      0.05000000074505806,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/conveyor_legs/collisions/mesh_11/box",
+    "center": [
+      -1.925962220132351,
+      0.07999998331069946,
+      -1.484947295188904
+    ],
+    "quaternion_wxyz": [
+      0.9882058501243591,
+      0.0,
+      -0.15313130894755866,
+      0.0
+    ],
+    "dimensions": [
+      2.1807339191436768,
+      0.05000000074505806,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_left/collisions/mesh_0/box",
+    "center": [
+      -2.0387926836205135,
+      -1.171748086810112,
+      -0.7044755883775122
+    ],
+    "quaternion_wxyz": [
+      0.7912402317123863,
+      0.5540321032223144,
+      -0.21201222556276747,
+      0.14845248576804015
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.01600000075995922,
+      0.34000000357627874
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_left/collisions/mesh_1/box",
+    "center": [
+      -2.008962177661718,
+      -1.0800000876188278,
+      -0.7561435278034332
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.1599999964237213,
+      0.01200000010430813
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_left/collisions/mesh_2/box",
+    "center": [
+      -2.06923268996545,
+      -1.3390130698680878,
+      -0.651751963571171
+    ],
+    "quaternion_wxyz": [
+      0.7912402317123863,
+      0.5540321032223144,
+      -0.21201222556276747,
+      0.14845248576804015
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.03999999910593033,
+      0.01600000075995922
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_right/collisions/mesh_0/box",
+    "center": [
+      -2.0387926836205135,
+      0.171748086810112,
+      -0.7044755883775122
+    ],
+    "quaternion_wxyz": [
+      0.7912402317123863,
+      -0.5540321032223144,
+      -0.21201222556276747,
+      -0.14845248576804015
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.01600000075995922,
+      0.34000000357627874
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_right/collisions/mesh_1/box",
+    "center": [
+      -2.008962177661718,
+      0.08000008761882782,
+      -0.7561435278034332
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.1599999964237213,
+      0.01200000010430813
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/guard_right/collisions/mesh_2/box",
+    "center": [
+      -2.06923268996545,
+      0.33901306986808777,
+      -0.651751963571171
+    ],
+    "quaternion_wxyz": [
+      0.7912402317123863,
+      -0.5540321032223144,
+      -0.21201222556276747,
+      -0.14845248576804015
+    ],
+    "dimensions": [
+      2.859999895095825,
+      0.03999999910593033,
+      0.01600000075995922
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/outlet_plate/collisions/mesh_0/box",
+    "center": [
+      -0.44822692315398704,
+      -0.5,
+      0.017065833085957216
+    ],
+    "quaternion_wxyz": [
+      0.981843181591848,
+      0.0,
+      -0.1896944036116969,
+      0.0
+    ],
+    "dimensions": [
+      0.3499999940395355,
+      1.100000023841858,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/outlet_plate/collisions/mesh_1/box",
+    "center": [
+      -0.6302975934569766,
+      -1.050000011920929,
+      -0.01906053649363537
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      0.02500000037252903,
+      0.03999999910593033,
+      0.09000000357627869
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/outlet_plate/collisions/mesh_2/box",
+    "center": [
+      -0.6302975934569766,
+      0.050000011920928955,
+      -0.01906053649363537
+    ],
+    "quaternion_wxyz": [
+      0.9659258127212524,
+      0.0,
+      -0.25881909573829354,
+      0.0
+    ],
+    "dimensions": [
+      0.02500000037252903,
+      0.03999999910593033,
+      0.09000000357627869
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/roller_head/collisions/mesh_0/cylinder",
+    "center": [
+      -0.6894242644309998,
+      -0.5,
+      -0.04165026664733906
+    ],
+    "quaternion_wxyz": [
+      0.6830127957563903,
+      0.6830125888402435,
+      -0.18301276541862857,
+      0.18301270997560248
+    ],
+    "dimensions": [
+      0.10999999940395355,
+      0.10999999940395355,
+      1.0199999809265137
+    ],
+    "representation": "cylinder_bounding_box",
+    "cylinder_axis": 2
+  },
+  {
+    "name": "/World/conveyor_module/roller_tail/collisions/mesh_0/cylinder",
+    "center": [
+      -3.2875000715255736,
+      -0.5,
+      -1.5416509819030764
+    ],
+    "quaternion_wxyz": [
+      0.6830127957563903,
+      0.6830125888402435,
+      -0.18301276541862857,
+      0.18301270997560248
+    ],
+    "dimensions": [
+      0.10999999940395355,
+      0.10999999940395355,
+      1.0199999809265137
+    ],
+    "representation": "cylinder_bounding_box",
+    "cylinder_axis": 2
+  },
+  {
+    "name": "/World/conveyor_module/floor_marking/collisions/mesh_0/box",
+    "center": [
+      -2.0009620070457457,
+      -1.2599999904632568,
+      -2.2175000000558795
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      3.098076105117798,
+      0.07999999821186066,
+      0.004999999888241291
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_0/box",
+    "center": [
+      1.0622249364852732,
+      -0.5000001151195808,
+      -0.08999988555908223
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.5,
+      0.1599999964237213,
+      0.1599999964237213
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_1/box",
+    "center": [
+      0.30222494602205097,
+      -0.49999988488041924,
+      -0.08999988555908223
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.5,
+      0.1599999964237213,
+      0.1599999964237213
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_2/box",
+    "center": [
+      0.6822249412536621,
+      -0.5,
+      -0.04999992370605488
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.2999999523162846,
+      0.6000000238418579,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_3/box",
+    "center": [
+      1.0622246032443698,
+      -1.6000001389613883,
+      -1.1774999809265139
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      2.0450000762939453
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_4/box",
+    "center": [
+      1.0622246032443698,
+      -1.6000001389613883,
+      -2.2100000002235176
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_5/box",
+    "center": [
+      0.3022246127811481,
+      -1.5999999087222267,
+      -1.1774999809265139
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      2.0450000762939453
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_6/box",
+    "center": [
+      0.3022246127811481,
+      -1.5999999087222267,
+      -2.2100000002235176
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_7/box",
+    "center": [
+      0.6822246080127592,
+      -1.6000000238418075,
+      -1.0834999990463259
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.0599999986588955,
+      0.6800000071525574,
+      0.05999999865889549
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_8/box",
+    "center": [
+      1.062225269726176,
+      0.5999999087222267,
+      -1.1774999809265139
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      2.0450000762939453
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_9/box",
+    "center": [
+      1.062225269726176,
+      0.5999999087222267,
+      -2.2100000002235176
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_10/box",
+    "center": [
+      0.3022252792629543,
+      0.6000001389613883,
+      -1.1774999809265139
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.07999999821186066,
+      0.07999999821186066,
+      2.0450000762939453
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_11/box",
+    "center": [
+      0.3022252792629543,
+      0.6000001389613883,
+      -2.2100000002235176
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.1599999964237213,
+      0.1599999964237213,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_12/box",
+    "center": [
+      0.6822252744945649,
+      0.6000000238418075,
+      -1.0834999990463259
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.0599999986588955,
+      0.6800000071525574,
+      0.05999999865889549
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_13/box",
+    "center": [
+      1.0622249364852732,
+      -0.5000001151195808,
+      -1.0834999990463259
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.200000047683716,
+      0.05000000074505807,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_frame/collisions/mesh_14/box",
+    "center": [
+      0.30222494602205097,
+      -0.49999988488041924,
+      -1.0834999990463259
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.200000047683716,
+      0.05000000074505807,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_belt/collisions/mesh_0/box",
+    "center": [
+      0.6822249412536621,
+      -0.5,
+      -0.02999994277954121
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      2.4000000953674316,
+      0.6000000238418579,
+      0.019999999552965164
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/parcel_1/collisions/mesh_0/box",
+    "center": [
+      0.682224702835083,
+      -1.149999976158142,
+      0.07000005125999431
+    ],
+    "quaternion_wxyz": [
+      0.6892101168632507,
+      0.0,
+      0.0,
+      0.7245615327999025
+    ],
+    "dimensions": [
+      0.3400000035762787,
+      0.300000011920929,
+      0.18000000715255737
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/parcel_1/collisions/mesh_1/box",
+    "center": [
+      0.682224702835083,
+      -1.149999976158142,
+      0.16150005042552928
+    ],
+    "quaternion_wxyz": [
+      0.6892101168632507,
+      0.0,
+      0.0,
+      0.7245615327999025
+    ],
+    "dimensions": [
+      0.31999999284744274,
+      0.05499999970197678,
+      0.003000000026077032
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/parcel_2/collisions/mesh_0/box",
+    "center": [
+      0.6822251796722412,
+      0.1499999761581421,
+      0.06000004589557628
+    ],
+    "quaternion_wxyz": [
+      0.7279987335205078,
+      0.0,
+      0.0,
+      0.6855784739856822
+    ],
+    "dimensions": [
+      0.23999999463558197,
+      0.2199999988079071,
+      0.1599999964237213
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/parcel_2/collisions/mesh_1/box",
+    "center": [
+      0.6822251796722412,
+      0.1499999761581421,
+      0.14150005459785442
+    ],
+    "quaternion_wxyz": [
+      0.7279987335205078,
+      0.0,
+      0.0,
+      0.6855784739856822
+    ],
+    "dimensions": [
+      0.2199999988079071,
+      0.054999999701976776,
+      0.003000000026077032
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_1/collisions/mesh_0/box",
+    "center": [
+      0.9262247055768855,
+      -1.1500000500770327,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_1/collisions/mesh_1/box",
+    "center": [
+      0.4382247000932804,
+      -1.1499999022392515,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_1/collisions/mesh_2/box",
+    "center": [
+      0.6822246289161924,
+      -1.3939999788999446,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_1/collisions/mesh_3/box",
+    "center": [
+      0.6822247767539735,
+      -0.9059999734163396,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_2/collisions/mesh_0/box",
+    "center": [
+      0.9262249439954646,
+      -0.5000000739188905,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_2/collisions/mesh_1/box",
+    "center": [
+      0.4382249385118595,
+      -0.49999992608110955,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_2/collisions/mesh_2/box",
+    "center": [
+      0.6822248673347715,
+      -0.7440000027418024,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_2/collisions/mesh_3/box",
+    "center": [
+      0.6822250151725526,
+      -0.25599999725819755,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_3/collisions/mesh_0/box",
+    "center": [
+      0.9262251824140437,
+      0.14999990223925164,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_3/collisions/mesh_1/box",
+    "center": [
+      0.4382251769304386,
+      0.15000005007703254,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.5,
+      0.01200000010430813,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_3/collisions/mesh_2/box",
+    "center": [
+      0.6822251057533506,
+      -0.09400002658366036,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_zone_3/collisions/mesh_3/box",
+    "center": [
+      0.6822252535911317,
+      0.39399997889994454,
+      0.005000048056244655
+    ],
+    "quaternion_wxyz": [
+      0.70710688829422,
+      0.0,
+      0.0,
+      0.7071066740788589
+    ],
+    "dimensions": [
+      0.01200000010430813,
+      0.4760000109672547,
+      0.05000000074505806
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  },
+  {
+    "name": "/World/conveyor_module/placement_roller_in/collisions/mesh_0/cylinder",
+    "center": [
+      0.6822244644165039,
+      -1.7000000476837158,
+      -0.07500001907348652
+    ],
+    "quaternion_wxyz": [
+      0.5000001514731345,
+      0.499999999999977,
+      0.4999998485268656,
+      0.499999999999977
+    ],
+    "dimensions": [
+      0.10999999940395355,
+      0.10999999940395355,
+      0.6200000047683716
+    ],
+    "representation": "cylinder_bounding_box",
+    "cylinder_axis": 2
+  },
+  {
+    "name": "/World/conveyor_module/placement_roller_out/collisions/mesh_0/cylinder",
+    "center": [
+      0.6822254180908203,
+      0.7000000476837158,
+      -0.07500001907348652
+    ],
+    "quaternion_wxyz": [
+      0.5000001514731345,
+      0.499999999999977,
+      0.4999998485268656,
+      0.499999999999977
+    ],
+    "dimensions": [
+      0.10999999940395355,
+      0.10999999940395355,
+      0.6200000047683716
+    ],
+    "representation": "cylinder_bounding_box",
+    "cylinder_axis": 2
+  },
+  {
+    "name": "/World/dizuo",
+    "center": [
+      -0.050000000000000044,
+      0.0,
+      -1.11
+    ],
+    "quaternion_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dimensions": [
+      0.35,
+      0.4,
+      2.22
+    ],
+    "representation": "box",
+    "cylinder_axis": null
+  }
+]

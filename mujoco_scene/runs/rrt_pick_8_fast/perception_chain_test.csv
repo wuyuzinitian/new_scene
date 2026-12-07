@@ -1,0 +1,4 @@
+case,end_to_end_s,sam3_s,graspgen_s,observation_prepare_s,cache_hit
+cold_first,3.034,1.663,0.932,1.777,False
+same_frame_cached,0.377,0.000,0.193,0.000,True
+new_frame_warm,1.094,0.636,0.204,0.709,False

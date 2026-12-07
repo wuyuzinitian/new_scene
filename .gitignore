@@ -1,0 +1,13 @@
+# 模型权重与 TensorRT 引擎（从上游获取，见 README 第 3 节）
+sam3/*.onnx
+sam3/*.plan
+source/models/**/*.pth
+
+# Python 与测试缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+source/{your_cache_dir}/
+
+# 本地环境配置
+local.env

@@ -1,0 +1,3 @@
+case,sam3_s,graspgen_s,other_s,end_to_end_s,segmentation_model_s,backend,picks,note
+cold_first,0.1534,0.4566,0.3653,0.9754,0.0456,yoloe26,1,first request after worker start
+new_frame_warm,0.1146,0.0793,0.3076,0.5015,0.0277,yoloe26,7,"per-pick single-instance median (fresh frame, no observation cache)"

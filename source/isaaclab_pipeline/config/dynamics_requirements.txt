@@ -1,0 +1,7 @@
+# Install only in the isolated piper_dynamics_py311 environment.
+pin==3.7.0
+cmeel-urdfdom==4.0.1
+cmeel-tinyxml2==10.0.0
+toppra==0.6.3
+numpy==2.3.5
+scipy==1.17.1
